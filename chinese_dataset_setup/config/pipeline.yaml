@@ -1,0 +1,40 @@
+# 标注流水线配置：只放模型与流程参数，API Key 一律通过环境变量读取。
+# 当前统一走火山方舟（ARK）OpenAI 兼容接口，三个模型共用一个 Key。
+
+providers:
+  ark_deepseek:
+    base_url: "https://ark.cn-beijing.volces.com/api/v3"
+    model: "deepseek-v4-1-flash-economy-261017"
+    api_key_env: "ARK_API_KEY"
+    json_mode: true
+    temperature: 0.0
+
+  ark_doubao:
+    base_url: "https://ark.cn-beijing.volces.com/api/v3"
+    model: "doubao-seed-2-1-lite-260915"
+    api_key_env: "ARK_API_KEY"
+    json_mode: true
+    temperature: 0.0
+
+  ark_kimi:
+    base_url: "https://ark.cn-beijing.volces.com/api/v3"
+    model: "kimi-k3-1-pro-261024"
+    api_key_env: "ARK_API_KEY"
+    json_mode: true
+    # 该模型仅接受 temperature=1
+    temperature: 1.0
+
+# 角色分工：脚本统一通过角色名取模型，切换模型只改这里。
+roles:
+  annotator: "ark_deepseek"   # 主力批量标注
+  verifier: "ark_doubao"      # 交叉复核 / 争议仲裁
+  generator: "ark_kimi"       # 生成式数据增强 / 备选主力
+  long_context: "ark_kimi"    # 整份合同通读
+
+pipeline:
+  annotate_concurrency: 4   # 并发请求数，受 ARK 限流约束
+  request_timeout: 180      # 单次请求超时（秒）
+  max_retries: 3
+  cluster_k: 8              # TF-IDF + KMeans 聚类簇数
+  sample_size: 200          # 分层抽样后的待标注条款数
+  random_seed: 42

@@ -1,0 +1,15 @@
+{
+  "n": 50,
+  "exact_type_agreement": 0.92,
+  "binary_agreement": 0.96,
+  "cohen_kappa_type": 0.9038,
+  "cohen_kappa_binary": 0.9153,
+  "annotator_risk_rate": 0.64,
+  "verifier_risk_rate": 0.6,
+  "disagreement_pairs": {
+    "D4->NONE": 1,
+    "G2->G1": 1,
+    "D5->M1": 1,
+    "C2->NONE": 1
+  }
+}

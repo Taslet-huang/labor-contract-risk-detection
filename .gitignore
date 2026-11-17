@@ -1,0 +1,24 @@
+# 密钥与本地环境配置
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 编辑器与工具产物
+.vscode/
+.idea/
+.screenshots/
+
+# 原子写入的临时文件
+*.tmp
+
+# CUAD 原始压缩包（内容与 cuad_data/data/ 重复，可由官方源重新下载）
+cuad_data/data.zip
+
+# 基础模型权重（475MB，公开的 roberta-base，可从 HuggingFace 获取后放回根目录）
+roberta-base-local/
