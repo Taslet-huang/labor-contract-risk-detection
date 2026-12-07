@@ -22,3 +22,27 @@ cuad_data/data.zip
 
 # 基础模型权重（475MB，公开的 roberta-base，可从 HuggingFace 获取后放回根目录）
 roberta-base-local/
+
+# L2 重排模型与抓取缓存（1.1GB，可由 L2_law/sources.yaml 与 modelscope 重新获取）
+L2_law/models/
+L2_law/raw/
+
+# L4 NLI 权重（409MB，ModelScope 可重新下载）
+L4_verify/models/
+
+# 中文底座与向量模型（411MB / 96MB，超 GitHub 单文件限制）
+chinese-roberta-local/
+L1_zh/models/
+
+# NFEC 检索缓存（可由 train_nfec.py --rag 重新生成，15MB）
+data/nfec/law_top*.jsonl
+
+# 训练临时产物与冒烟测试权重
+L1_zh/outputs/*_ckpt/
+L1_zh/outputs/smoke_*/
+L1_zh/outputs/nfec_lora/
+L1_zh/outputs/nfec_smoke_lora/
+
+# 逐合同报告（可由 eval_local.py --save-reports 重新生成）
+L3_local/outputs/reports_*/
+L3_local/outputs/smoke_reports/

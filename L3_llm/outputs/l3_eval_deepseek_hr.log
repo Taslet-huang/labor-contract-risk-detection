@@ -1,0 +1,51 @@
+﻿provider=deepseek model=deepseek-flash retriever=hybrid_rerank
+eval rows=125
+
+=== no_rag ===
+[no_rag] 20/125
+[no_rag] 40/125
+[no_rag] 60/125
+[no_rag] 80/125
+[no_rag] 100/125
+[no_rag] 120/125
+no_rag: F1 0.9091 P 0.8523 R 0.974 type 0.84 json 1.0 ref None ev 1.0 3.06s
+
+=== rag_k3 ===
+python : D:\py\Lib\site-packages\jieba\_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://s
+etuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30.
+ Refrain from using this package or pin to Setuptools<81.
+所在位置 行:15 字符: 1969
++ ... M = 'dumb'; python L3_llm/eval_l3.py --provider deepseek --retriever  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\py\Lib\site-... Setuptools<81.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  import pkg_resources
+Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\huang\AppData\Local\Temp\jieba.cache
+Loading model cost 0.559 seconds.
+Prefix dict has been built successfully.
+[rag_k3] 20/125
+[rag_k3] 40/125
+[rag_k3] 60/125
+[rag_k3] 80/125
+[rag_k3] 100/125
+[rag_k3] 120/125
+rag_k3: F1 0.9259 P 0.8824 R 0.974 type 0.856 json 1.0 ref 1.0 ev 1.0 3.96s
+
+=== rag_k5 ===
+[rag_k5] 20/125
+[rag_k5] 40/125
+[rag_k5] 60/125
+[rag_k5] 80/125
+[rag_k5] 100/125
+[rag_k5] 120/125
+rag_k5: F1 0.9212 P 0.8636 R 0.987 type 0.84 json 1.0 ref 1.0 ev 1.0 3.99s
+
+=== L3 基线对比（全量 125 条真实条款，deepseek-flash）===
+config         F1      P      R   type   json    ref     ev    lat
+no_rag     0.909 0.852 0.974 0.840 1.000   -   1.000   3.1s
+rag_k3     0.926 0.882 0.974 0.856 1.000 1.000 1.000   4.0s
+rag_k5     0.921 0.864 0.987 0.840 1.000 1.000 1.000   4.0s
+
+report -> D:\基于NIL与RAG的劳动合同风险识别方法研究\L3_llm\outputs\l3_baselines_report_deepseek_hr.json

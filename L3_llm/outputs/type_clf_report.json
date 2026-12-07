@@ -1,0 +1,137 @@
+{
+  "labels": [
+    "NONE",
+    "A1",
+    "A2",
+    "A3",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "C1",
+    "C2",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "E1",
+    "E2",
+    "E3",
+    "F1",
+    "F2",
+    "F3",
+    "G1",
+    "G2",
+    "H1",
+    "H2",
+    "H3",
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "J1",
+    "J2",
+    "K1",
+    "K2",
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "M1",
+    "M2",
+    "M3",
+    "N1",
+    "N2",
+    "N3",
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+  ],
+  "train": {
+    "total": 986,
+    "real": 85,
+    "synthetic": 901,
+    "folds": 8
+  },
+  "config": {
+    "epochs": 3,
+    "batch_size": 16,
+    "lr": 0.0002,
+    "max_len": 192,
+    "folds": 0,
+    "seed": 42,
+    "device": "cuda",
+    "fp16": true,
+    "skip_final": false
+  },
+  "lodo": {
+    "classifier": {
+      "n": 85,
+      "n_risk": 51,
+      "binary_acc": 0.4,
+      "risk_top1": 0.1569,
+      "recall@1": 0.1569,
+      "recall@3": 0.2745,
+      "recall@5": 0.3922,
+      "recall@8": 0.5294,
+      "union@8": 0.9804,
+      "union_size": 13.8
+    },
+    "type_ranker": {
+      "n_risk": 51,
+      "recall@1": 0.6275,
+      "recall@3": 0.8431,
+      "recall@5": 0.9216,
+      "recall@8": 0.9608
+    }
+  },
+  "dev": {
+    "classifier": {
+      "n": 20,
+      "n_risk": 13,
+      "binary_acc": 0.35,
+      "risk_top1": 0.1538,
+      "recall@1": 0.1538,
+      "recall@3": 0.1538,
+      "recall@5": 0.3077,
+      "recall@8": 0.3846,
+      "union@8": 1.0,
+      "union_size": 14.46
+    },
+    "type_ranker": {
+      "n": 20,
+      "n_risk": 13,
+      "recall@1": 0.5385,
+      "recall@3": 0.9231,
+      "recall@5": 0.9231,
+      "recall@8": 0.9231
+    }
+  },
+  "test": {
+    "classifier": {
+      "n": 20,
+      "n_risk": 13,
+      "binary_acc": 0.35,
+      "risk_top1": 0.1538,
+      "recall@1": 0.1538,
+      "recall@3": 0.1538,
+      "recall@5": 0.3077,
+      "recall@8": 0.5385,
+      "union@8": 1.0,
+      "union_size": 13.31
+    },
+    "type_ranker": {
+      "n": 20,
+      "n_risk": 13,
+      "recall@1": 0.4615,
+      "recall@3": 0.9231,
+      "recall@5": 0.9231,
+      "recall@8": 1.0
+    }
+  },
+  "model_dir": "L3_llm\\outputs\\type_clf_lora"
+}

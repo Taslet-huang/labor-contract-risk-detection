@@ -1,0 +1,160 @@
+{
+  "eval_rows": 125,
+  "provider": "qwen",
+  "model": "qwen3.8-flash",
+  "configs": {
+    "no_rag": {
+      "top_k": null,
+      "overall": {
+        "n": 125,
+        "json_valid_rate": 1.0,
+        "precision": 0.9342,
+        "recall": 0.9221,
+        "f1": 0.9281,
+        "type_exact": 0.856,
+        "type_acc_on_risk": 0.8312,
+        "ref_valid_rate": null,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 2.5
+      },
+      "train": {
+        "n": 85,
+        "json_valid_rate": 1.0,
+        "precision": 0.9412,
+        "recall": 0.9412,
+        "f1": 0.9412,
+        "type_exact": 0.8706,
+        "type_acc_on_risk": 0.8431,
+        "ref_valid_rate": null,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 2.41
+      },
+      "dev": {
+        "n": 20,
+        "json_valid_rate": 1.0,
+        "precision": 0.9231,
+        "recall": 0.9231,
+        "f1": 0.9231,
+        "type_exact": 0.85,
+        "type_acc_on_risk": 0.8462,
+        "ref_valid_rate": null,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 2.59
+      },
+      "test": {
+        "n": 20,
+        "json_valid_rate": 1.0,
+        "precision": 0.9167,
+        "recall": 0.8462,
+        "f1": 0.88,
+        "type_exact": 0.8,
+        "type_acc_on_risk": 0.7692,
+        "ref_valid_rate": null,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 2.8
+      }
+    },
+    "rag_k3": {
+      "top_k": 3,
+      "overall": {
+        "n": 125,
+        "json_valid_rate": 1.0,
+        "precision": 0.925,
+        "recall": 0.961,
+        "f1": 0.9427,
+        "type_exact": 0.864,
+        "type_acc_on_risk": 0.8571,
+        "ref_valid_rate": 0.8986,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 2.67
+      },
+      "train": {
+        "n": 85,
+        "json_valid_rate": 1.0,
+        "precision": 0.9231,
+        "recall": 0.9412,
+        "f1": 0.932,
+        "type_exact": 0.8471,
+        "type_acc_on_risk": 0.8235,
+        "ref_valid_rate": 0.9091,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 2.68
+      },
+      "dev": {
+        "n": 20,
+        "json_valid_rate": 1.0,
+        "precision": 0.9286,
+        "recall": 1.0,
+        "f1": 0.963,
+        "type_exact": 0.9,
+        "type_acc_on_risk": 0.9231,
+        "ref_valid_rate": 0.8333,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 2.51
+      },
+      "test": {
+        "n": 20,
+        "json_valid_rate": 1.0,
+        "precision": 0.9286,
+        "recall": 1.0,
+        "f1": 0.963,
+        "type_exact": 0.9,
+        "type_acc_on_risk": 0.9231,
+        "ref_valid_rate": 0.9231,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 2.74
+      }
+    },
+    "rag_k5": {
+      "top_k": 5,
+      "overall": {
+        "n": 125,
+        "json_valid_rate": 1.0,
+        "precision": 0.9012,
+        "recall": 0.9481,
+        "f1": 0.9241,
+        "type_exact": 0.832,
+        "type_acc_on_risk": 0.8312,
+        "ref_valid_rate": 0.9296,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 2.87
+      },
+      "train": {
+        "n": 85,
+        "json_valid_rate": 1.0,
+        "precision": 0.8909,
+        "recall": 0.9608,
+        "f1": 0.9245,
+        "type_exact": 0.8353,
+        "type_acc_on_risk": 0.8431,
+        "ref_valid_rate": 0.9583,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 2.83
+      },
+      "dev": {
+        "n": 20,
+        "json_valid_rate": 1.0,
+        "precision": 0.9231,
+        "recall": 0.9231,
+        "f1": 0.9231,
+        "type_exact": 0.8,
+        "type_acc_on_risk": 0.7692,
+        "ref_valid_rate": 0.8182,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 2.71
+      },
+      "test": {
+        "n": 20,
+        "json_valid_rate": 1.0,
+        "precision": 0.9231,
+        "recall": 0.9231,
+        "f1": 0.9231,
+        "type_exact": 0.85,
+        "type_acc_on_risk": 0.8462,
+        "ref_valid_rate": 0.9167,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 3.17
+      }
+    }
+  }
+}

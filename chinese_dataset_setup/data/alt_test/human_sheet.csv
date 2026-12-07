@@ -1,4 +1,4 @@
-﻿﻿﻿﻿item_id,clause_id,text,pred_risk_type,pred_risk_level,pred_confidence,annotator_1,annotator_2,annotator_3,notes
+﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿item_id,clause_id,text,pred_risk_type,pred_risk_level,pred_confidence,annotator_1,annotator_2,annotator_3,notes
 ALT001,seed_005-C008,保密义务：乙方对甲方商业秘密承担永久保密义务，不因劳动合同解除或终止而失效。,I5,low,0.7,I5,I5,I5,
 ALT002,seed_006-C006,职业危害告知：甲方未对乙方进行职业健康检查，工作场所的消毒剂、放射设备等危害由乙方自行注意防护。,G2,medium,0.9,G2,G2,G2,
 ALT003,seed_003-C009,其他约定：乙方不得在外兼职，否则甲方有权解除合同并没收当月工资。,D5,high,0.95,D5,D5,D5,

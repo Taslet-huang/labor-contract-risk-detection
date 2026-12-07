@@ -1,0 +1,23 @@
+{
+  "weights": "L1_zh/outputs/nfec_base_lora",
+  "contracts": [
+    {
+      "contract_id": "Contract_00168",
+      "gold_level": "高风险",
+      "pred_level": "高风险",
+      "pred_score": 0.3333,
+      "pred_types": [
+        "争议管辖规避",
+        "报酬单方控制",
+        "从属性控制",
+        "安全责任转嫁"
+      ],
+      "audit": "pass"
+    }
+  ],
+  "audit": {
+    "pass": 1,
+    "warn": 0,
+    "fail": 0
+  }
+}

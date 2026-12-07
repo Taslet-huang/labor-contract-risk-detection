@@ -1,0 +1,41 @@
+{
+  "provider": "deepseek",
+  "model": "deepseek-flash",
+  "seed": 42,
+  "neg_per_clause": 2,
+  "law_pool_size": 710,
+  "law_refs_resolved": 75,
+  "law_refs_total": 80,
+  "n": 2309,
+  "violations": 200,
+  "violation_rate": 0.0866,
+  "json_valid_rate": 1.0,
+  "by_source": {
+    "gold_positive": {
+      "n": 257,
+      "violation_rate": 0.7354
+    },
+    "hard_negative": {
+      "n": 310,
+      "violation_rate": 0.0323
+    },
+    "random_negative": {
+      "n": 1742,
+      "violation_rate": 0.0006
+    }
+  },
+  "by_split": {
+    "train": {
+      "n": 2182,
+      "violation_rate": 0.0756
+    },
+    "dev": {
+      "n": 62,
+      "violation_rate": 0.2742
+    },
+    "test": {
+      "n": 65,
+      "violation_rate": 0.2769
+    }
+  }
+}

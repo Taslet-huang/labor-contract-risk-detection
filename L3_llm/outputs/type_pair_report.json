@@ -1,0 +1,84 @@
+{
+  "train": {
+    "total": 986,
+    "real": 85,
+    "synthetic": 901,
+    "folds": 8
+  },
+  "config": {
+    "epochs": 3,
+    "batch_size": 16,
+    "lr": 0.0002,
+    "max_len": 256,
+    "neg_per_risk": 4,
+    "folds": 0,
+    "seed": 42,
+    "device": "cuda",
+    "fp16": true,
+    "skip_final": false
+  },
+  "lodo": {
+    "cross_encoder": {
+      "n": 85,
+      "n_risk": 51,
+      "binary_acc": 0.6118,
+      "risk_top1": 0.5098,
+      "recall@1": 0.5098,
+      "recall@3": 0.6667,
+      "recall@5": 0.7255,
+      "recall@8": 0.7843,
+      "union@8": 0.9608,
+      "union_size": 12.88
+    },
+    "type_ranker": {
+      "n_risk": 51,
+      "recall@1": 0.6275,
+      "recall@3": 0.8431,
+      "recall@5": 0.9216,
+      "recall@8": 0.9608
+    }
+  },
+  "dev": {
+    "cross_encoder": {
+      "n": 20,
+      "n_risk": 13,
+      "binary_acc": 0.65,
+      "risk_top1": 0.5385,
+      "recall@1": 0.5385,
+      "recall@3": 0.7692,
+      "recall@5": 0.8462,
+      "recall@8": 0.8462,
+      "union@8": 1.0,
+      "union_size": 12.46
+    },
+    "type_ranker": {
+      "n_risk": 13,
+      "recall@1": 0.5385,
+      "recall@3": 0.9231,
+      "recall@5": 0.9231,
+      "recall@8": 0.9231
+    }
+  },
+  "test": {
+    "cross_encoder": {
+      "n": 20,
+      "n_risk": 13,
+      "binary_acc": 0.65,
+      "risk_top1": 0.4615,
+      "recall@1": 0.4615,
+      "recall@3": 0.7692,
+      "recall@5": 0.8462,
+      "recall@8": 0.8462,
+      "union@8": 1.0,
+      "union_size": 11.46
+    },
+    "type_ranker": {
+      "n_risk": 13,
+      "recall@1": 0.4615,
+      "recall@3": 0.9231,
+      "recall@5": 0.9231,
+      "recall@8": 1.0
+    }
+  },
+  "model_dir": "L3_llm\\outputs\\type_pair_lora"
+}

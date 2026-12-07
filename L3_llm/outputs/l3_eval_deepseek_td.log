@@ -1,0 +1,17 @@
+﻿provider=deepseek model=deepseek-flash retriever=dense type_top_n=8 type_driven=True
+eval rows=125
+
+=== type_driven ===
+[type_driven] 20/125
+[type_driven] 40/125
+[type_driven] 60/125
+[type_driven] 80/125
+[type_driven] 100/125
+[type_driven] 120/125
+type_driven: F1 0.9404 P 0.9595 R 0.9221 type 0.88 json 1.0 ref 1.0 ev 1.0 4.36s
+
+=== L3 基线对比（全量 125 条真实条款，deepseek-flash）===
+config         F1      P      R   type   json    ref     ev    lat
+type_driven 0.940 0.960 0.922 0.880 1.000 1.000 1.000   4.4s
+
+report -> D:\基于NIL与RAG的劳动合同风险识别方法研究\L3_llm\outputs\l3_baselines_report_deepseek_td.json

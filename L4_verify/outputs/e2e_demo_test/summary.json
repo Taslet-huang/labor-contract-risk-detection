@@ -1,0 +1,50 @@
+{
+  "weights": "L1_zh/outputs/nfec_base_lora",
+  "contracts": [
+    {
+      "contract_id": "Contract_00009",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "audit": "pass"
+    },
+    {
+      "contract_id": "Contract_00011",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "audit": "pass"
+    },
+    {
+      "contract_id": "Contract_00015",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0003,
+      "pred_types": [],
+      "audit": "pass"
+    },
+    {
+      "contract_id": "Contract_00023",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "audit": "pass"
+    },
+    {
+      "contract_id": "Contract_00034",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "audit": "pass"
+    }
+  ],
+  "audit": {
+    "pass": 5,
+    "warn": 0,
+    "fail": 0
+  }
+}

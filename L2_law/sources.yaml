@@ -1,0 +1,67 @@
+# L2 法条语料来源（权威站点）。
+# 每条：key -> 显示名 / 下载 URL / 需要保留的条号（留空表示全部）
+# 说明：npc.gov.cn 对脚本抓取返回统一占位页，因此优先使用政府门户与部委站点。
+
+laws:
+  laodonghetong:
+    name: "劳动合同法"
+    url: "https://www.nmg.gov.cn/ztzl/suiygk/rlzyhshbzt_27125/202112/t20211215_1978027.html"
+    keep: []
+  laodongfa:
+    name: "劳动法"
+    url: "https://www.nmg.gov.cn/ztzl/suiygk/rlzyhshbzt_27125/202112/t20211215_1978227.html"
+    keep: []
+  shebao:
+    name: "社会保险法"
+    url: "https://www.gov.cn/guoqing/2021-10/29/content_5647616.htm"
+    keep: []
+  zhiyebing:
+    name: "职业病防治法"
+    url: "http://www.npc.gov.cn/zgrdw/npc/xinwen/2019-01/07/content_2070275.htm"
+    keep: []
+  anquan:
+    name: "安全生产法"
+    url: "https://www.mem.gov.cn/fw/flfgbz/fg/202107/t20210716_416558.shtml"
+    keep: []
+  nianxiu:
+    name: "职工带薪年休假条例"
+    url: "https://www.gov.cn/gongbao/content/2008/content_859865.htm"
+    keep: []
+  gongzi:
+    name: "工资支付暂行规定"
+    url: "https://www.gov.cn/zhengce/2022-08/31/content_5711284.htm"
+    keep: []
+  gongjijin:
+    name: "住房公积金管理条例"
+    url: "https://www.gov.cn/gongbao/content/2002/content_61418.htm"
+    keep: []
+  tiaojie:
+    name: "劳动争议调解仲裁法"
+    url: "http://rst.gxzf.gov.cn/zwgk/xxgkzcfg/gjflfg/t3244669.shtml"
+    keep: []
+  sifa1:
+    name: "劳动争议司法解释一"
+    url: "https://www.court.gov.cn/zixun/xiangqing/282121.html"
+    keep: []
+  minfadian:
+    name: "民法典"
+    url: ""
+    # 全文站点分页且抓取不稳定，仅保留与劳动合同风险直接相关的条，见 manual/minfadian.txt
+    manual: "minfadian.txt"
+    keep: []
+  gerenxinxi:
+    name: "个人信息保护法"
+    url: "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
+    keep: []
+  xinyetai:
+    name: "关于维护新就业形态劳动者劳动保障权益的指导意见"
+    url: "https://www.gov.cn/zhengce/zhengceku/2021-07/23/content_5626761.htm"
+    # 人社部发〔2021〕56 号：新业态用工的专门规范，按「一、…（一）…」切块
+    style: "policy"
+    keep: []
+  queren:
+    name: "关于确立劳动关系有关事项的通知"
+    url: "https://jshrss.jiangsu.gov.cn/art/2009/11/19/art_77279_9074935.html"
+    # 劳社部发〔2005〕12 号：劳动关系认定三要件，官方站点有反爬，已缓存 raw/queren.html
+    style: "policy"
+    keep: []

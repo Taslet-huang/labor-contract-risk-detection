@@ -1,0 +1,44 @@
+{
+  "source": "data\\external\\nfec_risk_contracts.jsonl",
+  "contracts": 1500,
+  "contract_split": {
+    "train": 1050,
+    "dev": 225,
+    "test": 225
+  },
+  "risk_level": {
+    "无风险": 619,
+    "中风险": 661,
+    "高风险": 220
+  },
+  "risk_types": {
+    "从属性控制": 674,
+    "报酬单方控制": 231,
+    "主体关系去劳动化": 225,
+    "安全责任转嫁": 168,
+    "单方免责": 129,
+    "信息强制授权": 90,
+    "解除权失衡": 64,
+    "争议管辖规避": 45
+  },
+  "align": {
+    "text": 881
+  },
+  "clauses": {
+    "train": 26010,
+    "dev": 5664,
+    "test": 5715
+  },
+  "labels": {
+    "dev:-1": 3481,
+    "dev:0": 1999,
+    "dev:1": 184,
+    "test:-1": 3502,
+    "test:0": 2036,
+    "test:1": 177,
+    "train:-1": 15579,
+    "train:0": 9572,
+    "train:1": 859
+  },
+  "avg_clauses": 24.93
+}

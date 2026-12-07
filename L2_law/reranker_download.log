@@ -1,0 +1,1569 @@
+﻿python : 2026-11-21 13:33:53,539 | INFO    | modelscope_hub.download | Downloading 5 files from BAAI/bge-reranker-base@
+master
+所在位置 行:15 字符: 1969
++ ... M = 'dumb'; python -c "from modelscope import snapshot_download; prin ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-11-21 13:3...ker-base@master:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+Downloading:   0%|          | 0/5 [00:00<?, ?file/s]
+
+model.safetensors:  27%|██▋       | 296M/1.11G [00:00<?, ?B/s][A
+
+model.safetensors:  27%|██▋       | 297M/1.11G [00:00<03:10, 4.29MB/s][A
+
+model.safetensors:  27%|██▋       | 297M/1.11G [00:12<03:10, 4.29MB/s][A
+
+model.safetensors:  27%|██▋       | 298M/1.11G [00:12<1:33:50, 145kB/s][A
+
+model.safetensors:  27%|██▋       | 299M/1.11G [00:14<1:04:20, 211kB/s][A
+
+model.safetensors:  27%|██▋       | 300M/1.11G [00:16<47:07, 287kB/s]  [A
+
+model.safetensors:  27%|██▋       | 302M/1.11G [00:16<22:41, 595kB/s][A
+
+model.safetensors:  27%|██▋       | 303M/1.11G [00:16<17:16, 781kB/s][A
+
+model.safetensors:  27%|██▋       | 304M/1.11G [00:17<16:18, 826kB/s][A
+
+model.safetensors:  27%|██▋       | 305M/1.11G [00:18<12:47, 1.05MB/s][A
+
+model.safetensors:  28%|██▊       | 306M/1.11G [00:18<10:35, 1.27MB/s][A
+
+model.safetensors:  28%|██▊       | 307M/1.11G [00:19<10:50, 1.24MB/s][A
+
+model.safetensors:  28%|██▊       | 308M/1.11G [00:19<08:32, 1.57MB/s][A
+
+model.safetensors:  28%|██▊       | 309M/1.11G [00:20<07:26, 1.80MB/s][A
+
+model.safetensors:  28%|██▊       | 310M/1.11G [00:20<07:25, 1.80MB/s][A
+
+model.safetensors:  28%|██▊       | 311M/1.11G [00:21<09:31, 1.40MB/s][A
+
+model.safetensors:  28%|██▊       | 314M/1.11G [00:22<06:57, 1.91MB/s][A
+
+model.safetensors:  28%|██▊       | 315M/1.11G [00:23<09:25, 1.41MB/s][A
+
+model.safetensors:  28%|██▊       | 316M/1.11G [00:24<09:12, 1.44MB/s][A
+
+model.safetensors:  28%|██▊       | 317M/1.11G [00:24<07:33, 1.75MB/s][A
+
+model.safetensors:  29%|██▊       | 318M/1.11G [00:25<08:36, 1.54MB/s][A
+
+model.safetensors:  29%|██▊       | 319M/1.11G [00:26<07:50, 1.69MB/s][A
+
+model.safetensors:  29%|██▉       | 320M/1.11G [00:26<06:27, 2.05MB/s][A
+
+model.safetensors:  29%|██▉       | 321M/1.11G [00:26<06:01, 2.19MB/s][A
+
+model.safetensors:  29%|██▉       | 322M/1.11G [00:27<09:06, 1.45MB/s][A
+
+model.safetensors:  29%|██▉       | 324M/1.11G [00:28<06:09, 2.13MB/s][A
+
+model.safetensors:  29%|██▉       | 325M/1.11G [00:28<05:57, 2.20MB/s][A
+
+model.safetensors:  29%|██▉       | 326M/1.11G [00:33<20:18, 645kB/s] [A
+
+model.safetensors:  29%|██▉       | 327M/1.11G [00:33<15:16, 857kB/s][A
+
+model.safetensors:  30%|██▉       | 329M/1.11G [00:34<09:01, 1.44MB/s][A
+
+model.safetensors:  30%|██▉       | 330M/1.11G [00:34<08:41, 1.50MB/s][A
+
+model.safetensors:  30%|██▉       | 331M/1.11G [00:35<09:54, 1.31MB/s][A
+
+model.safetensors:  30%|██▉       | 332M/1.11G [00:36<08:32, 1.52MB/s][A
+
+model.safetensors:  30%|██▉       | 333M/1.11G [00:36<07:33, 1.72MB/s][A
+
+model.safetensors:  30%|███       | 334M/1.11G [00:36<06:53, 1.88MB/s][A
+
+model.safetensors:  30%|███       | 336M/1.11G [00:37<07:54, 1.64MB/s][A
+
+model.safetensors:  30%|███       | 337M/1.11G [00:38<06:34, 1.97MB/s][A
+
+model.safetensors:  30%|███       | 338M/1.11G [00:38<06:37, 1.95MB/s][A
+
+model.safetensors:  30%|███       | 339M/1.11G [00:40<11:52, 1.09MB/s][A
+
+model.safetensors:  31%|███       | 340M/1.11G [00:41<10:46, 1.19MB/s][A
+
+model.safetensors:  31%|███       | 341M/1.11G [00:41<08:17, 1.55MB/s][A
+
+model.safetensors:  31%|███       | 342M/1.11G [00:41<06:35, 1.95MB/s][A
+
+model.safetensors:  31%|███       | 343M/1.11G [00:41<05:08, 2.49MB/s][A
+
+model.safetensors:  31%|███       | 344M/1.11G [00:42<05:02, 2.54MB/s][A
+
+model.safetensors:  31%|███       | 345M/1.11G [00:42<05:42, 2.24MB/s][A
+
+model.safetensors:  31%|███       | 346M/1.11G [00:43<06:10, 2.07MB/s][A
+
+model.safetensors:  31%|███       | 347M/1.11G [00:43<06:21, 2.01MB/s][A
+
+model.safetensors:  31%|███▏      | 348M/1.11G [00:44<06:28, 1.97MB/s][A
+
+model.safetensors:  31%|███▏      | 349M/1.11G [00:45<09:30, 1.34MB/s][A
+
+model.safetensors:  31%|███▏      | 350M/1.11G [00:46<10:17, 1.23MB/s][A
+
+model.safetensors:  32%|███▏      | 351M/1.11G [00:47<08:02, 1.58MB/s][A
+
+model.safetensors:  32%|███▏      | 352M/1.11G [00:47<06:07, 2.07MB/s][A
+
+model.safetensors:  32%|███▏      | 353M/1.11G [00:47<05:15, 2.41MB/s][A
+
+model.safetensors:  32%|███▏      | 354M/1.11G [00:48<05:52, 2.15MB/s][A
+
+model.safetensors:  32%|███▏      | 355M/1.11G [00:48<05:37, 2.24MB/s][A
+
+model.safetensors:  32%|███▏      | 357M/1.11G [00:49<06:00, 2.10MB/s][A
+
+model.safetensors:  32%|███▏      | 358M/1.11G [00:49<06:11, 2.03MB/s][A
+
+model.safetensors:  32%|███▏      | 359M/1.11G [00:50<06:36, 1.90MB/s][A
+
+model.safetensors:  32%|███▏      | 360M/1.11G [00:50<06:37, 1.89MB/s][A
+
+model.safetensors:  32%|███▏      | 361M/1.11G [00:51<06:28, 1.93MB/s][A
+
+model.safetensors:  33%|███▎      | 362M/1.11G [00:51<06:33, 1.91MB/s][A
+
+model.safetensors:  33%|███▎      | 363M/1.11G [00:52<06:36, 1.89MB/s][A
+
+model.safetensors:  33%|███▎      | 364M/1.11G [00:53<06:45, 1.84MB/s][A
+
+model.safetensors:  33%|███▎      | 365M/1.11G [00:53<06:45, 1.84MB/s][A
+
+model.safetensors:  33%|███▎      | 366M/1.11G [00:54<06:46, 1.84MB/s][A
+
+model.safetensors:  33%|███▎      | 367M/1.11G [00:54<06:41, 1.85MB/s][A
+
+model.safetensors:  33%|███▎      | 368M/1.11G [00:55<08:27, 1.47MB/s][A
+
+model.safetensors:  33%|███▎      | 369M/1.11G [00:56<09:32, 1.30MB/s][A
+
+model.safetensors:  33%|███▎      | 370M/1.11G [00:57<07:21, 1.68MB/s][A
+
+model.safetensors:  33%|███▎      | 371M/1.11G [00:57<05:45, 2.14MB/s][A
+
+model.safetensors:  33%|███▎      | 372M/1.11G [00:57<06:12, 1.98MB/s][A
+
+model.safetensors:  34%|███▎      | 373M/1.11G [00:58<07:12, 1.71MB/s][A
+
+model.safetensors:  34%|███▎      | 374M/1.11G [00:59<06:28, 1.90MB/s][A
+
+model.safetensors:  34%|███▍      | 375M/1.11G [00:59<06:34, 1.87MB/s][A
+
+model.safetensors:  34%|███▍      | 376M/1.11G [01:00<06:35, 1.86MB/s][A
+
+model.safetensors:  34%|███▍      | 377M/1.11G [01:00<06:37, 1.85MB/s][A
+
+model.safetensors:  34%|███▍      | 379M/1.11G [01:01<06:34, 1.86MB/s][A
+
+model.safetensors:  34%|███▍      | 380M/1.11G [01:02<06:44, 1.81MB/s][A
+
+model.safetensors:  34%|███▍      | 381M/1.11G [01:02<06:49, 1.79MB/s][A
+
+model.safetensors:  34%|███▍      | 382M/1.11G [01:03<06:37, 1.84MB/s][A
+
+model.safetensors:  34%|███▍      | 383M/1.11G [01:03<06:53, 1.76MB/s][A
+
+model.safetensors:  35%|███▍      | 384M/1.11G [01:04<06:47, 1.79MB/s][A
+
+model.safetensors:  35%|███▍      | 385M/1.11G [01:05<07:16, 1.67MB/s][A
+
+model.safetensors:  35%|███▍      | 386M/1.11G [01:05<06:37, 1.83MB/s][A
+
+model.safetensors:  35%|███▍      | 387M/1.11G [01:06<06:32, 1.85MB/s][A
+
+model.safetensors:  35%|███▍      | 388M/1.11G [01:06<06:37, 1.82MB/s][A
+
+model.safetensors:  35%|███▍      | 389M/1.11G [01:07<06:45, 1.78MB/s][A
+
+model.safetensors:  35%|███▌      | 390M/1.11G [01:07<06:28, 1.86MB/s][A
+
+model.safetensors:  35%|███▌      | 391M/1.11G [01:08<06:41, 1.80MB/s][A
+
+model.safetensors:  35%|███▌      | 392M/1.11G [01:09<06:35, 1.82MB/s][A
+
+model.safetensors:  35%|███▌      | 393M/1.11G [01:09<06:35, 1.82MB/s][A
+
+model.safetensors:  35%|███▌      | 394M/1.11G [01:10<06:26, 1.86MB/s][A
+
+model.safetensors:  36%|███▌      | 395M/1.11G [01:10<06:29, 1.84MB/s][A
+
+model.safetensors:  36%|███▌      | 396M/1.11G [01:11<06:30, 1.83MB/s][A
+
+model.safetensors:  36%|███▌      | 397M/1.11G [01:11<06:44, 1.77MB/s][A
+
+model.safetensors:  36%|███▌      | 398M/1.11G [01:12<06:37, 1.80MB/s][A
+
+model.safetensors:  36%|███▌      | 400M/1.11G [01:13<07:33, 1.57MB/s][A
+
+model.safetensors:  36%|███▌      | 401M/1.11G [01:14<08:47, 1.35MB/s][A
+
+model.safetensors:  36%|███▌      | 402M/1.11G [01:15<08:48, 1.35MB/s][A
+
+model.safetensors:  36%|███▌      | 403M/1.11G [01:15<06:52, 1.72MB/s][A
+
+model.safetensors:  36%|███▋      | 404M/1.11G [01:15<05:27, 2.16MB/s][A
+
+model.safetensors:  36%|███▋      | 405M/1.11G [01:16<05:37, 2.09MB/s][A
+
+model.safetensors:  36%|███▋      | 406M/1.11G [01:16<05:40, 2.07MB/s][A
+
+model.safetensors:  37%|███▋      | 407M/1.11G [01:17<05:58, 1.97MB/s][A
+
+model.safetensors:  37%|███▋      | 408M/1.11G [01:17<06:24, 1.83MB/s][A
+
+model.safetensors:  37%|███▋      | 409M/1.11G [01:18<06:01, 1.95MB/s][A
+
+model.safetensors:  37%|███▋      | 410M/1.11G [01:18<06:06, 1.92MB/s][A
+
+model.safetensors:  37%|███▋      | 411M/1.11G [01:19<06:23, 1.83MB/s][A
+
+model.safetensors:  37%|███▋      | 412M/1.11G [01:20<06:12, 1.88MB/s][A
+
+model.safetensors:  37%|███▋      | 413M/1.11G [01:20<06:42, 1.74MB/s][A
+
+model.safetensors:  37%|███▋      | 414M/1.11G [01:21<06:12, 1.87MB/s][A
+
+model.safetensors:  37%|███▋      | 415M/1.11G [01:21<06:07, 1.89MB/s][A
+
+model.safetensors:  37%|███▋      | 416M/1.11G [01:25<15:18, 757kB/s] [A
+
+model.safetensors:  38%|███▊      | 417M/1.11G [01:25<11:44, 986kB/s][A
+
+model.safetensors:  38%|███▊      | 418M/1.11G [01:25<08:49, 1.31MB/s][A
+
+model.safetensors:  38%|███▊      | 419M/1.11G [01:25<06:49, 1.69MB/s][A
+
+model.safetensors:  38%|███▊      | 420M/1.11G [01:26<05:28, 2.11MB/s][A
+
+model.safetensors:  38%|███▊      | 422M/1.11G [01:26<06:21, 1.81MB/s][A
+
+model.safetensors:  38%|███▊      | 423M/1.11G [01:27<05:53, 1.95MB/s][A
+
+model.safetensors:  38%|███▊      | 424M/1.11G [01:27<06:12, 1.85MB/s][A
+
+model.safetensors:  38%|███▊      | 425M/1.11G [01:28<06:16, 1.83MB/s][A
+
+model.safetensors:  38%|███▊      | 426M/1.11G [01:29<06:37, 1.73MB/s][A
+
+model.safetensors:  38%|███▊      | 427M/1.11G [01:30<08:02, 1.42MB/s][A
+
+model.safetensors:  38%|███▊      | 428M/1.11G [01:30<07:47, 1.46MB/s][A
+
+model.safetensors:  39%|███▊      | 429M/1.11G [01:31<06:50, 1.66MB/s][A
+
+model.safetensors:  39%|███▊      | 430M/1.11G [01:31<05:20, 2.13MB/s][A
+
+model.safetensors:  39%|███▊      | 431M/1.11G [01:32<05:31, 2.05MB/s][A
+
+model.safetensors:  39%|███▉      | 432M/1.11G [01:32<05:24, 2.09MB/s][A
+
+model.safetensors:  39%|███▉      | 433M/1.11G [01:33<05:39, 2.00MB/s][A
+
+model.safetensors:  39%|███▉      | 434M/1.11G [01:33<05:48, 1.95MB/s][A
+
+model.safetensors:  39%|███▉      | 435M/1.11G [01:34<05:51, 1.93MB/s][A
+
+model.safetensors:  39%|███▉      | 436M/1.11G [01:34<05:57, 1.89MB/s][A
+
+model.safetensors:  39%|███▉      | 437M/1.11G [01:35<06:06, 1.84MB/s][A
+
+model.safetensors:  39%|███▉      | 438M/1.11G [01:35<06:09, 1.82MB/s][A
+
+model.safetensors:  40%|███▉      | 439M/1.11G [01:36<05:56, 1.89MB/s][A
+
+model.safetensors:  40%|███▉      | 440M/1.11G [01:37<05:58, 1.87MB/s][A
+
+model.safetensors:  40%|███▉      | 441M/1.11G [01:37<06:24, 1.74MB/s][A
+
+model.safetensors:  40%|███▉      | 442M/1.11G [01:38<05:50, 1.91MB/s][A
+
+model.safetensors:  40%|███▉      | 444M/1.11G [01:38<05:54, 1.88MB/s][A
+
+model.safetensors:  40%|███▉      | 445M/1.11G [01:39<07:32, 1.47MB/s][A
+
+model.safetensors:  40%|████      | 446M/1.11G [01:41<09:12, 1.21MB/s][A
+
+model.safetensors:  40%|████      | 447M/1.11G [01:41<07:16, 1.52MB/s][A
+
+model.safetensors:  40%|████      | 448M/1.11G [01:41<05:40, 1.95MB/s][A
+
+model.safetensors:  40%|████      | 449M/1.11G [01:41<04:36, 2.40MB/s][A
+
+model.safetensors:  40%|████      | 450M/1.11G [01:42<04:49, 2.29MB/s][A
+
+model.safetensors:  41%|████      | 451M/1.11G [01:42<05:09, 2.14MB/s][A
+
+model.safetensors:  41%|████      | 452M/1.11G [01:43<05:29, 2.01MB/s][A
+
+model.safetensors:  41%|████      | 453M/1.11G [01:44<05:45, 1.91MB/s][A
+
+model.safetensors:  41%|████      | 454M/1.11G [01:44<05:37, 1.95MB/s][A
+
+model.safetensors:  41%|████      | 455M/1.11G [01:45<05:45, 1.90MB/s][A
+
+model.safetensors:  41%|████      | 456M/1.11G [01:45<05:57, 1.83MB/s][A
+
+model.safetensors:  41%|████      | 457M/1.11G [01:46<05:53, 1.85MB/s][A
+
+model.safetensors:  41%|████      | 458M/1.11G [01:46<06:05, 1.79MB/s][A
+
+model.safetensors:  41%|████▏     | 459M/1.11G [01:47<05:49, 1.87MB/s][A
+
+model.safetensors:  41%|████▏     | 460M/1.11G [01:47<05:52, 1.85MB/s][A
+
+model.safetensors:  41%|████▏     | 461M/1.11G [01:48<06:01, 1.80MB/s][A
+
+model.safetensors:  42%|████▏     | 462M/1.11G [01:49<05:51, 1.85MB/s][A
+
+model.safetensors:  42%|████▏     | 463M/1.11G [01:49<06:10, 1.75MB/s][A
+
+model.safetensors:  42%|████▏     | 465M/1.11G [01:50<05:44, 1.88MB/s][A
+
+model.safetensors:  42%|████▏     | 466M/1.11G [01:50<05:44, 1.87MB/s][A
+
+model.safetensors:  42%|████▏     | 467M/1.11G [01:51<05:53, 1.82MB/s][A
+
+model.safetensors:  42%|████▏     | 468M/1.11G [01:51<05:47, 1.86MB/s][A
+
+model.safetensors:  42%|████▏     | 469M/1.11G [01:52<05:45, 1.86MB/s][A
+
+model.safetensors:  42%|████▏     | 470M/1.11G [01:53<05:59, 1.79MB/s][A
+
+model.safetensors:  42%|████▏     | 471M/1.11G [01:53<05:57, 1.79MB/s][A
+
+model.safetensors:  42%|████▏     | 472M/1.11G [01:54<05:55, 1.80MB/s][A
+
+model.safetensors:  43%|████▎     | 473M/1.11G [01:54<05:55, 1.80MB/s][A
+
+model.safetensors:  43%|████▎     | 474M/1.11G [01:55<06:02, 1.76MB/s][A
+
+model.safetensors:  43%|████▎     | 475M/1.11G [01:56<05:52, 1.81MB/s][A
+
+model.safetensors:  43%|████▎     | 476M/1.11G [01:56<05:42, 1.86MB/s][A
+
+model.safetensors:  43%|████▎     | 477M/1.11G [01:57<06:25, 1.65MB/s][A
+
+model.safetensors:  43%|████▎     | 478M/1.11G [01:58<06:49, 1.55MB/s][A
+
+model.safetensors:  43%|████▎     | 479M/1.11G [01:59<07:49, 1.35MB/s][A
+
+model.safetensors:  43%|████▎     | 480M/1.11G [01:59<06:18, 1.67MB/s][A
+
+model.safetensors:  43%|████▎     | 481M/1.11G [01:59<04:55, 2.13MB/s][A
+
+model.safetensors:  43%|████▎     | 482M/1.11G [02:00<04:58, 2.11MB/s][A
+
+model.safetensors:  43%|████▎     | 483M/1.11G [02:00<05:18, 1.97MB/s][A
+
+model.safetensors:  44%|████▎     | 484M/1.11G [02:01<05:18, 1.97MB/s][A
+
+model.safetensors:  44%|████▎     | 485M/1.11G [02:01<05:34, 1.87MB/s][A
+
+model.safetensors:  44%|████▎     | 487M/1.11G [02:02<05:37, 1.85MB/s][A
+
+model.safetensors:  44%|████▍     | 488M/1.11G [02:03<05:32, 1.88MB/s][A
+
+model.safetensors:  44%|████▍     | 489M/1.11G [02:03<05:31, 1.88MB/s][A
+
+model.safetensors:  44%|████▍     | 490M/1.11G [02:04<05:30, 1.88MB/s][A
+
+model.safetensors:  44%|████▍     | 491M/1.11G [02:04<05:35, 1.85MB/s][A
+
+model.safetensors:  44%|████▍     | 492M/1.11G [02:05<05:39, 1.83MB/s][A
+
+model.safetensors:  44%|████▍     | 493M/1.11G [02:05<05:43, 1.80MB/s][A
+
+model.safetensors:  44%|████▍     | 494M/1.11G [02:06<05:41, 1.81MB/s][A
+
+model.safetensors:  44%|████▍     | 495M/1.11G [02:07<05:48, 1.77MB/s][A
+
+model.safetensors:  45%|████▍     | 496M/1.11G [02:07<06:13, 1.65MB/s][A
+
+model.safetensors:  45%|████▍     | 497M/1.11G [02:08<06:08, 1.67MB/s][A
+
+model.safetensors:  45%|████▍     | 498M/1.11G [02:09<06:19, 1.62MB/s][A
+
+model.safetensors:  45%|████▍     | 499M/1.11G [02:09<05:46, 1.77MB/s][A
+
+model.safetensors:  45%|████▍     | 500M/1.11G [02:10<05:51, 1.74MB/s][A
+
+model.safetensors:  45%|████▌     | 501M/1.11G [02:10<05:40, 1.79MB/s][A
+
+model.safetensors:  45%|████▌     | 502M/1.11G [02:11<05:44, 1.77MB/s][A
+
+model.safetensors:  45%|████▌     | 503M/1.11G [02:12<05:37, 1.80MB/s][A
+
+model.safetensors:  45%|████▌     | 504M/1.11G [02:12<05:34, 1.82MB/s][A
+
+model.safetensors:  45%|████▌     | 505M/1.11G [02:13<05:27, 1.85MB/s][A
+
+model.safetensors:  46%|████▌     | 506M/1.11G [02:13<05:30, 1.83MB/s][A
+
+model.safetensors:  46%|████▌     | 508M/1.11G [02:14<05:27, 1.85MB/s][A
+
+model.safetensors:  46%|████▌     | 509M/1.11G [02:14<05:27, 1.84MB/s][A
+
+model.safetensors:  46%|████▌     | 510M/1.11G [02:15<05:35, 1.80MB/s][A
+
+model.safetensors:  46%|████▌     | 511M/1.11G [02:15<05:29, 1.83MB/s][A
+
+model.safetensors:  46%|████▌     | 512M/1.11G [02:16<05:25, 1.85MB/s][A
+
+model.safetensors:  46%|████▌     | 513M/1.11G [02:17<05:31, 1.81MB/s][A
+
+model.safetensors:  46%|████▌     | 514M/1.11G [02:17<05:43, 1.74MB/s][A
+
+model.safetensors:  46%|████▋     | 515M/1.11G [02:18<05:13, 1.90MB/s][A
+
+model.safetensors:  46%|████▋     | 516M/1.11G [02:18<05:22, 1.85MB/s][A
+
+model.safetensors:  46%|████▋     | 517M/1.11G [02:19<05:19, 1.86MB/s][A
+
+model.safetensors:  47%|████▋     | 518M/1.11G [02:20<05:25, 1.82MB/s][A
+
+model.safetensors:  47%|████▋     | 519M/1.11G [02:20<05:23, 1.84MB/s][A
+
+model.safetensors:  47%|████▋     | 520M/1.11G [02:21<05:28, 1.80MB/s][A
+
+model.safetensors:  47%|████▋     | 521M/1.11G [02:21<05:15, 1.87MB/s][A
+
+model.safetensors:  47%|████▋     | 522M/1.11G [02:22<05:24, 1.82MB/s][A
+
+model.safetensors:  47%|████▋     | 523M/1.11G [02:22<05:25, 1.81MB/s][A
+
+model.safetensors:  47%|████▋     | 524M/1.11G [02:23<05:22, 1.82MB/s][A
+
+model.safetensors:  47%|████▋     | 525M/1.11G [02:24<05:17, 1.85MB/s][A
+
+model.safetensors:  47%|████▋     | 526M/1.11G [02:24<05:22, 1.82MB/s][A
+
+model.safetensors:  47%|████▋     | 527M/1.11G [02:25<05:21, 1.82MB/s][A
+
+model.safetensors:  48%|████▊     | 528M/1.11G [02:25<05:28, 1.78MB/s][A
+
+model.safetensors:  48%|████▊     | 530M/1.11G [02:26<05:22, 1.81MB/s][A
+
+model.safetensors:  48%|████▊     | 531M/1.11G [02:26<05:15, 1.84MB/s][A
+
+model.safetensors:  48%|████▊     | 532M/1.11G [02:27<05:15, 1.84MB/s][A
+
+model.safetensors:  48%|████▊     | 533M/1.11G [02:28<05:21, 1.80MB/s][A
+
+model.safetensors:  48%|████▊     | 534M/1.11G [02:28<05:33, 1.73MB/s][A
+
+model.safetensors:  48%|████▊     | 535M/1.11G [02:29<05:08, 1.87MB/s][A
+
+model.safetensors:  48%|████▊     | 536M/1.11G [02:29<05:08, 1.87MB/s][A
+
+model.safetensors:  48%|████▊     | 537M/1.11G [02:30<05:16, 1.82MB/s][A
+
+model.safetensors:  48%|████▊     | 538M/1.11G [02:30<05:14, 1.83MB/s][A
+
+model.safetensors:  48%|████▊     | 539M/1.11G [02:32<06:58, 1.37MB/s][A
+
+model.safetensors:  49%|████▊     | 540M/1.11G [02:33<07:56, 1.20MB/s][A
+
+model.safetensors:  49%|████▊     | 541M/1.11G [02:33<06:19, 1.50MB/s][A
+
+model.safetensors:  49%|████▊     | 542M/1.11G [02:33<04:59, 1.91MB/s][A
+
+model.safetensors:  49%|████▉     | 543M/1.11G [02:33<03:53, 2.44MB/s][A
+
+model.safetensors:  49%|████▉     | 544M/1.11G [02:34<04:00, 2.37MB/s][A
+
+model.safetensors:  49%|████▉     | 545M/1.11G [02:34<04:25, 2.14MB/s][A
+
+model.safetensors:  49%|████▉     | 546M/1.11G [02:38<12:25, 760kB/s] [A
+
+model.safetensors:  49%|████▉     | 547M/1.11G [02:44<24:54, 378kB/s][A
+
+model.safetensors:  49%|████▉     | 548M/1.11G [02:45<21:07, 445kB/s][A
+
+model.safetensors:  49%|████▉     | 548M/1.11G [03:02<21:07, 445kB/s][A
+
+model.safetensors:  49%|████▉     | 549M/1.11G [03:04<1:05:53, 142kB/s][A
+
+model.safetensors:  49%|████▉     | 551M/1.11G [03:06<50:53, 184kB/s]  [A
+
+model.safetensors:  50%|████▉     | 552M/1.11G [03:07<36:57, 253kB/s][A
+
+model.safetensors:  50%|████▉     | 553M/1.11G [03:07<26:29, 352kB/s][A
+
+model.safetensors:  50%|████▉     | 554M/1.11G [03:08<19:55, 467kB/s][A
+
+model.safetensors:  50%|████▉     | 555M/1.11G [03:09<16:34, 561kB/s][A
+
+model.safetensors:  50%|████▉     | 556M/1.11G [03:09<13:36, 682kB/s][A
+
+model.safetensors:  50%|█████     | 557M/1.11G [03:10<10:14, 904kB/s][A
+
+model.safetensors:  50%|█████     | 558M/1.11G [03:10<09:32, 969kB/s][A
+
+model.safetensors:  50%|█████     | 559M/1.11G [03:12<09:28, 974kB/s][A
+
+model.safetensors:  50%|█████     | 560M/1.11G [03:12<09:02, 1.02MB/s][A
+
+model.safetensors:  50%|█████     | 561M/1.11G [03:14<09:10, 1.00MB/s][A
+
+model.safetensors:  51%|█████     | 562M/1.11G [03:15<10:29, 874kB/s] [A
+
+model.safetensors:  51%|█████     | 563M/1.11G [03:15<07:41, 1.19MB/s][A
+
+model.safetensors:  51%|█████     | 564M/1.11G [03:15<05:40, 1.61MB/s][A
+
+model.safetensors:  51%|█████     | 565M/1.11G [03:16<04:53, 1.86MB/s][A
+
+model.safetensors:  51%|█████     | 566M/1.11G [03:17<06:00, 1.52MB/s][A
+
+model.safetensors:  51%|█████     | 567M/1.11G [03:17<04:56, 1.84MB/s][A
+
+model.safetensors:  51%|█████     | 568M/1.11G [03:19<08:56, 1.01MB/s][A
+
+model.safetensors:  51%|█████     | 569M/1.11G [03:20<07:41, 1.18MB/s][A
+
+model.safetensors:  51%|█████▏    | 570M/1.11G [03:20<05:59, 1.51MB/s][A
+
+model.safetensors:  51%|█████▏    | 571M/1.11G [03:20<04:58, 1.81MB/s][A
+
+model.safetensors:  51%|█████▏    | 573M/1.11G [03:21<05:19, 1.69MB/s][A
+
+model.safetensors:  52%|█████▏    | 574M/1.11G [03:21<04:52, 1.84MB/s][A
+
+model.safetensors:  52%|█████▏    | 575M/1.11G [03:22<05:31, 1.62MB/s][A
+
+model.safetensors:  52%|█████▏    | 576M/1.11G [03:22<04:35, 1.95MB/s][A
+
+model.safetensors:  52%|█████▏    | 577M/1.11G [03:23<05:06, 1.75MB/s][A
+
+model.safetensors:  52%|█████▏    | 578M/1.11G [03:24<05:23, 1.65MB/s][A
+
+model.safetensors:  52%|█████▏    | 579M/1.11G [03:25<06:09, 1.45MB/s][A
+
+model.safetensors:  52%|█████▏    | 580M/1.11G [03:26<06:03, 1.46MB/s][A
+
+model.safetensors:  52%|█████▏    | 581M/1.11G [03:27<07:28, 1.19MB/s][A
+
+model.safetensors:  52%|█████▏    | 582M/1.11G [03:28<09:00, 981kB/s] [A
+
+model.safetensors:  52%|█████▏    | 583M/1.11G [03:29<07:27, 1.18MB/s][A
+
+model.safetensors:  53%|█████▎    | 584M/1.11G [03:30<08:14, 1.07MB/s][A
+
+model.safetensors:  53%|█████▎    | 585M/1.11G [03:30<06:57, 1.26MB/s][A
+
+model.safetensors:  53%|█████▎    | 586M/1.11G [03:31<06:29, 1.35MB/s][A
+
+model.safetensors:  53%|█████▎    | 587M/1.11G [03:32<07:44, 1.13MB/s][A
+
+model.safetensors:  53%|█████▎    | 588M/1.11G [03:34<08:52, 984kB/s] [A
+
+model.safetensors:  53%|█████▎    | 589M/1.11G [03:34<07:03, 1.23MB/s][A
+
+model.safetensors:  53%|█████▎    | 590M/1.11G [03:34<05:42, 1.52MB/s][A
+
+model.safetensors:  53%|█████▎    | 591M/1.11G [03:35<04:57, 1.75MB/s][A
+
+model.safetensors:  53%|█████▎    | 592M/1.11G [03:35<04:23, 1.97MB/s][A
+
+model.safetensors:  53%|█████▎    | 593M/1.11G [03:37<06:44, 1.28MB/s][A
+
+model.safetensors:  53%|█████▎    | 595M/1.11G [03:38<06:50, 1.26MB/s][A
+
+model.safetensors:  54%|█████▎    | 596M/1.11G [03:39<07:19, 1.18MB/s][A
+
+model.safetensors:  54%|█████▎    | 597M/1.11G [03:39<06:04, 1.42MB/s][A
+
+model.safetensors:  54%|█████▎    | 598M/1.11G [03:39<04:38, 1.85MB/s][A
+
+model.safetensors:  54%|█████▍    | 599M/1.11G [03:40<04:18, 1.99MB/s][A
+
+model.safetensors:  54%|█████▍    | 600M/1.11G [03:40<04:12, 2.03MB/s][A
+
+model.safetensors:  54%|█████▍    | 601M/1.11G [03:41<04:55, 1.73MB/s][A
+
+model.safetensors:  54%|█████▍    | 602M/1.11G [03:42<05:20, 1.59MB/s][A
+
+model.safetensors:  54%|█████▍    | 603M/1.11G [03:42<04:09, 2.04MB/s][A
+
+model.safetensors:  54%|█████▍    | 604M/1.11G [03:43<06:03, 1.40MB/s][A
+
+model.safetensors:  54%|█████▍    | 605M/1.11G [03:44<05:07, 1.65MB/s][A
+
+model.safetensors:  54%|█████▍    | 606M/1.11G [03:44<05:21, 1.58MB/s][A
+
+model.safetensors:  55%|█████▍    | 607M/1.11G [03:45<05:29, 1.53MB/s][A
+
+model.safetensors:  55%|█████▍    | 608M/1.11G [03:46<07:22, 1.14MB/s][A
+
+model.safetensors:  55%|█████▍    | 609M/1.11G [03:47<05:35, 1.50MB/s][A
+
+model.safetensors:  55%|█████▍    | 610M/1.11G [03:48<07:35, 1.10MB/s][A
+
+model.safetensors:  55%|█████▍    | 611M/1.11G [03:49<07:09, 1.17MB/s][A
+
+model.safetensors:  55%|█████▌    | 612M/1.11G [03:50<08:09, 1.02MB/s][A
+
+model.safetensors:  55%|█████▌    | 613M/1.11G [03:51<06:53, 1.21MB/s][A
+
+model.safetensors:  55%|█████▌    | 614M/1.11G [03:51<06:19, 1.31MB/s][A
+
+model.safetensors:  55%|█████▌    | 616M/1.11G [03:52<05:40, 1.46MB/s][A
+
+model.safetensors:  55%|█████▌    | 617M/1.11G [03:52<04:35, 1.80MB/s][A
+
+model.safetensors:  56%|█████▌    | 618M/1.11G [03:53<05:10, 1.59MB/s][A
+
+model.safetensors:  56%|█████▌    | 619M/1.11G [03:54<05:10, 1.59MB/s][A
+
+model.safetensors:  56%|█████▌    | 620M/1.11G [03:54<04:56, 1.66MB/s][A
+
+model.safetensors:  56%|█████▌    | 621M/1.11G [03:55<04:29, 1.82MB/s][A
+
+model.safetensors:  56%|█████▌    | 622M/1.11G [03:56<05:14, 1.56MB/s][A
+
+model.safetensors:  56%|█████▌    | 623M/1.11G [03:56<04:46, 1.71MB/s][A
+
+model.safetensors:  56%|█████▌    | 624M/1.11G [03:57<05:18, 1.54MB/s][A
+
+model.safetensors:  56%|█████▌    | 625M/1.11G [03:58<05:00, 1.62MB/s][A
+
+model.safetensors:  56%|█████▋    | 626M/1.11G [03:58<04:42, 1.72MB/s][A
+
+model.safetensors:  56%|█████▋    | 627M/1.11G [03:59<04:53, 1.65MB/s][A
+
+model.safetensors:  56%|█████▋    | 628M/1.11G [03:59<04:19, 1.86MB/s][A
+
+model.safetensors:  57%|█████▋    | 629M/1.11G [04:02<10:34, 762kB/s] [A
+
+model.safetensors:  57%|█████▋    | 630M/1.11G [04:03<07:49, 1.03MB/s][A
+
+model.safetensors:  57%|█████▋    | 631M/1.11G [04:03<06:01, 1.33MB/s][A
+
+model.safetensors:  57%|█████▋    | 632M/1.11G [04:03<04:36, 1.74MB/s][A
+
+model.safetensors:  57%|█████▋    | 633M/1.11G [04:04<04:39, 1.71MB/s][A
+
+model.safetensors:  57%|█████▋    | 634M/1.11G [04:04<04:29, 1.78MB/s][A
+
+model.safetensors:  57%|█████▋    | 635M/1.11G [04:05<04:24, 1.80MB/s][A
+
+model.safetensors:  57%|█████▋    | 636M/1.11G [04:05<04:44, 1.67MB/s][A
+
+model.safetensors:  57%|█████▋    | 638M/1.11G [04:08<08:36, 919kB/s] [A
+
+model.safetensors:  57%|█████▋    | 639M/1.11G [04:08<06:42, 1.18MB/s][A
+
+model.safetensors:  58%|█████▊    | 640M/1.11G [04:08<05:14, 1.50MB/s][A
+
+model.safetensors:  58%|█████▊    | 641M/1.11G [04:08<03:54, 2.01MB/s][A
+
+model.safetensors:  58%|█████▊    | 642M/1.11G [04:09<03:02, 2.58MB/s][A
+
+model.safetensors:  58%|█████▊    | 643M/1.11G [04:10<05:37, 1.39MB/s][A
+
+model.safetensors:  58%|█████▊    | 644M/1.11G [04:10<04:25, 1.76MB/s][A
+
+model.safetensors:  58%|█████▊    | 645M/1.11G [04:11<03:35, 2.17MB/s][A
+
+model.safetensors:  58%|█████▊    | 646M/1.11G [04:11<03:48, 2.04MB/s][A
+
+model.safetensors:  58%|█████▊    | 647M/1.11G [04:12<03:31, 2.20MB/s][A
+
+model.safetensors:  58%|█████▊    | 648M/1.11G [04:13<05:20, 1.45MB/s][A
+
+model.safetensors:  58%|█████▊    | 649M/1.11G [04:15<09:09, 843kB/s] [A
+
+model.safetensors:  58%|█████▊    | 650M/1.11G [04:16<06:43, 1.15MB/s][A
+
+model.safetensors:  59%|█████▊    | 651M/1.11G [04:16<04:56, 1.55MB/s][A
+
+model.safetensors:  59%|█████▊    | 652M/1.11G [04:16<04:00, 1.91MB/s][A
+
+model.safetensors:  59%|█████▊    | 653M/1.11G [04:16<03:30, 2.18MB/s][A
+
+model.safetensors:  59%|█████▉    | 654M/1.11G [04:18<05:51, 1.30MB/s][A
+
+model.safetensors:  59%|█████▉    | 655M/1.11G [04:18<04:49, 1.58MB/s][A
+
+model.safetensors:  59%|█████▉    | 656M/1.11G [04:18<03:56, 1.93MB/s][A
+
+model.safetensors:  59%|█████▉    | 657M/1.11G [04:19<04:31, 1.68MB/s][A
+
+model.safetensors:  59%|█████▉    | 659M/1.11G [04:20<04:56, 1.53MB/s][A
+
+model.safetensors:  59%|█████▉    | 660M/1.11G [04:20<03:52, 1.95MB/s][A
+
+model.safetensors:  59%|█████▉    | 661M/1.11G [04:21<03:50, 1.96MB/s][A
+
+model.safetensors:  59%|█████▉    | 662M/1.11G [04:21<03:27, 2.17MB/s][A
+
+model.safetensors:  60%|█████▉    | 663M/1.11G [04:21<03:14, 2.31MB/s][A
+
+model.safetensors:  60%|█████▉    | 664M/1.11G [04:22<02:59, 2.49MB/s][A
+
+model.safetensors:  60%|█████▉    | 665M/1.11G [04:22<03:21, 2.22MB/s][A
+
+model.safetensors:  60%|█████▉    | 666M/1.11G [04:23<03:36, 2.06MB/s][A
+
+model.safetensors:  60%|█████▉    | 667M/1.11G [04:24<04:03, 1.83MB/s][A
+
+model.safetensors:  60%|██████    | 668M/1.11G [04:25<04:57, 1.49MB/s][A
+
+model.safetensors:  60%|██████    | 669M/1.11G [04:25<04:13, 1.75MB/s][A
+
+model.safetensors:  60%|██████    | 670M/1.11G [04:25<03:39, 2.01MB/s][A
+
+model.safetensors:  60%|██████    | 671M/1.11G [04:26<03:34, 2.06MB/s][A
+
+model.safetensors:  60%|██████    | 672M/1.11G [04:28<06:18, 1.16MB/s][A
+
+model.safetensors:  61%|██████    | 673M/1.11G [04:29<06:10, 1.19MB/s][A
+
+model.safetensors:  61%|██████    | 674M/1.11G [04:29<05:17, 1.38MB/s][A
+
+model.safetensors:  61%|██████    | 675M/1.11G [04:30<04:48, 1.52MB/s][A
+
+model.safetensors:  61%|██████    | 676M/1.11G [04:30<04:13, 1.72MB/s][A
+
+model.safetensors:  61%|██████    | 677M/1.11G [04:30<03:28, 2.09MB/s][A
+
+model.safetensors:  61%|██████    | 678M/1.11G [04:31<03:17, 2.19MB/s][A
+
+model.safetensors:  61%|██████    | 679M/1.11G [04:31<02:47, 2.59MB/s][A
+
+model.safetensors:  61%|██████    | 681M/1.11G [04:31<02:36, 2.76MB/s][A
+
+model.safetensors:  61%|██████▏   | 682M/1.11G [04:32<02:54, 2.47MB/s][A
+
+model.safetensors:  61%|██████▏   | 683M/1.11G [04:32<03:15, 2.20MB/s][A
+
+model.safetensors:  61%|██████▏   | 684M/1.11G [04:33<03:27, 2.07MB/s][A
+
+model.safetensors:  62%|██████▏   | 685M/1.11G [04:34<03:38, 1.96MB/s][A
+
+model.safetensors:  62%|██████▏   | 686M/1.11G [04:34<03:47, 1.87MB/s][A
+
+model.safetensors:  62%|██████▏   | 687M/1.11G [04:36<05:33, 1.28MB/s][A
+
+model.safetensors:  62%|██████▏   | 688M/1.11G [04:36<04:38, 1.52MB/s][A
+
+model.safetensors:  62%|██████▏   | 689M/1.11G [04:36<03:37, 1.94MB/s][A
+
+model.safetensors:  62%|██████▏   | 690M/1.11G [04:36<02:48, 2.51MB/s][A
+
+model.safetensors:  62%|██████▏   | 691M/1.11G [04:37<03:53, 1.81MB/s][A
+
+model.safetensors:  62%|██████▏   | 692M/1.11G [04:38<03:16, 2.13MB/s][A
+
+model.safetensors:  62%|██████▏   | 693M/1.11G [04:38<03:00, 2.33MB/s][A
+
+model.safetensors:  62%|██████▏   | 694M/1.11G [04:39<03:48, 1.83MB/s][A
+
+model.safetensors:  63%|██████▎   | 695M/1.11G [04:39<03:16, 2.12MB/s][A
+
+model.safetensors:  63%|██████▎   | 696M/1.11G [04:42<07:27, 930kB/s] [A
+
+model.safetensors:  63%|██████▎   | 697M/1.11G [04:42<05:57, 1.16MB/s][A
+
+model.safetensors:  63%|██████▎   | 698M/1.11G [04:42<04:50, 1.42MB/s][A
+
+model.safetensors:  63%|██████▎   | 699M/1.11G [04:43<04:27, 1.54MB/s][A
+
+model.safetensors:  63%|██████▎   | 700M/1.11G [04:43<03:37, 1.89MB/s][A
+
+model.safetensors:  63%|██████▎   | 701M/1.11G [04:44<03:23, 2.02MB/s][A
+
+model.safetensors:  63%|██████▎   | 703M/1.11G [04:44<02:53, 2.36MB/s][A
+
+model.safetensors:  63%|██████▎   | 704M/1.11G [04:45<03:33, 1.92MB/s][A
+
+model.safetensors:  63%|██████▎   | 705M/1.11G [04:45<02:52, 2.37MB/s][A
+
+model.safetensors:  63%|██████▎   | 706M/1.11G [04:46<04:15, 1.59MB/s][A
+
+model.safetensors:  64%|██████▎   | 707M/1.11G [04:48<07:03, 956kB/s] [A
+
+model.safetensors:  64%|██████▎   | 708M/1.11G [04:49<05:53, 1.15MB/s][A
+
+model.safetensors:  64%|██████▎   | 709M/1.11G [04:49<04:45, 1.41MB/s][A
+
+model.safetensors:  64%|██████▍   | 710M/1.11G [04:49<03:57, 1.69MB/s][A
+
+model.safetensors:  64%|██████▍   | 711M/1.11G [04:50<03:44, 1.79MB/s][A
+
+model.safetensors:  64%|██████▍   | 712M/1.11G [04:50<02:55, 2.28MB/s][A
+
+model.safetensors:  64%|██████▍   | 713M/1.11G [04:50<02:32, 2.62MB/s][A
+
+model.safetensors:  64%|██████▍   | 714M/1.11G [04:51<02:59, 2.22MB/s][A
+
+model.safetensors:  64%|██████▍   | 715M/1.11G [04:52<04:25, 1.50MB/s][A
+
+model.safetensors:  64%|██████▍   | 716M/1.11G [04:53<04:40, 1.41MB/s][A
+
+model.safetensors:  64%|██████▍   | 717M/1.11G [04:53<03:31, 1.87MB/s][A
+
+model.safetensors:  65%|██████▍   | 718M/1.11G [04:54<03:12, 2.05MB/s][A
+
+model.safetensors:  65%|██████▍   | 719M/1.11G [04:54<02:51, 2.29MB/s][A
+
+model.safetensors:  65%|██████▍   | 720M/1.11G [04:54<03:03, 2.13MB/s][A
+
+model.safetensors:  65%|██████▍   | 721M/1.11G [04:55<02:33, 2.55MB/s][A
+
+model.safetensors:  65%|██████▍   | 722M/1.11G [04:55<03:15, 1.99MB/s][A
+
+model.safetensors:  65%|██████▌   | 724M/1.11G [04:56<03:07, 2.07MB/s][A
+
+model.safetensors:  65%|██████▌   | 725M/1.11G [04:57<03:35, 1.80MB/s][A
+
+model.safetensors:  65%|██████▌   | 726M/1.11G [04:57<03:00, 2.15MB/s][A
+
+model.safetensors:  65%|██████▌   | 727M/1.11G [04:59<06:31, 984kB/s] [A
+
+model.safetensors:  65%|██████▌   | 728M/1.11G [05:00<05:21, 1.19MB/s][A
+
+model.safetensors:  66%|██████▌   | 729M/1.11G [05:00<04:40, 1.37MB/s][A
+
+model.safetensors:  66%|██████▌   | 730M/1.11G [05:00<03:36, 1.77MB/s][A
+
+model.safetensors:  66%|██████▌   | 731M/1.11G [05:01<03:48, 1.67MB/s][A
+
+model.safetensors:  66%|██████▌   | 732M/1.11G [05:01<03:01, 2.10MB/s][A
+
+model.safetensors:  66%|██████▌   | 733M/1.11G [05:02<02:44, 2.30MB/s][A
+
+model.safetensors:  66%|██████▌   | 734M/1.11G [05:02<02:47, 2.25MB/s][A
+
+model.safetensors:  66%|██████▌   | 735M/1.11G [05:03<03:29, 1.80MB/s][A
+
+model.safetensors:  66%|██████▌   | 736M/1.11G [05:04<03:28, 1.80MB/s][A
+
+model.safetensors:  66%|██████▋   | 737M/1.11G [05:04<02:47, 2.24MB/s][A
+
+model.safetensors:  66%|██████▋   | 738M/1.11G [05:04<02:53, 2.15MB/s][A
+
+model.safetensors:  66%|██████▋   | 739M/1.11G [05:07<07:17, 853kB/s] [A
+
+model.safetensors:  67%|██████▋   | 740M/1.11G [05:08<05:35, 1.11MB/s][A
+
+model.safetensors:  67%|██████▋   | 741M/1.11G [05:08<04:21, 1.42MB/s][A
+
+model.safetensors:  67%|██████▋   | 742M/1.11G [05:08<03:21, 1.83MB/s][A
+
+model.safetensors:  67%|██████▋   | 743M/1.11G [05:08<02:54, 2.11MB/s][A
+
+model.safetensors:  67%|██████▋   | 744M/1.11G [05:09<02:49, 2.17MB/s][A
+
+model.safetensors:  67%|██████▋   | 746M/1.11G [05:10<03:38, 1.68MB/s][A
+
+model.safetensors:  67%|██████▋   | 747M/1.11G [05:11<03:52, 1.57MB/s][A
+
+model.safetensors:  67%|██████▋   | 748M/1.11G [05:11<03:03, 1.99MB/s][A
+
+model.safetensors:  67%|██████▋   | 749M/1.11G [05:11<02:46, 2.18MB/s][A
+
+model.safetensors:  67%|██████▋   | 750M/1.11G [05:11<02:32, 2.37MB/s][A
+
+model.safetensors:  68%|██████▊   | 751M/1.11G [05:12<02:58, 2.02MB/s][A
+
+model.safetensors:  68%|██████▊   | 752M/1.11G [05:13<03:11, 1.88MB/s][A
+
+model.safetensors:  68%|██████▊   | 753M/1.11G [05:13<03:00, 1.99MB/s][A
+
+model.safetensors:  68%|██████▊   | 754M/1.11G [05:16<07:05, 842kB/s] [A
+
+model.safetensors:  68%|██████▊   | 755M/1.11G [05:17<05:33, 1.07MB/s][A
+
+model.safetensors:  68%|██████▊   | 756M/1.11G [05:17<04:15, 1.39MB/s][A
+
+model.safetensors:  68%|██████▊   | 757M/1.11G [05:17<03:26, 1.72MB/s][A
+
+model.safetensors:  68%|██████▊   | 758M/1.11G [05:17<03:01, 1.95MB/s][A
+
+model.safetensors:  68%|██████▊   | 759M/1.11G [05:18<03:10, 1.85MB/s][A
+
+model.safetensors:  68%|██████▊   | 760M/1.11G [05:18<02:48, 2.09MB/s][A
+
+model.safetensors:  68%|██████▊   | 761M/1.11G [05:20<04:29, 1.30MB/s][A
+
+model.safetensors:  69%|██████▊   | 762M/1.11G [05:21<04:39, 1.25MB/s][A
+
+model.safetensors:  69%|██████▊   | 763M/1.11G [05:21<03:52, 1.50MB/s][A
+
+model.safetensors:  69%|██████▊   | 764M/1.11G [05:22<03:14, 1.79MB/s][A
+
+model.safetensors:  69%|██████▉   | 765M/1.11G [05:22<02:43, 2.12MB/s][A
+
+model.safetensors:  69%|██████▉   | 767M/1.11G [05:22<02:26, 2.35MB/s][A
+
+model.safetensors:  69%|██████▉   | 768M/1.11G [05:23<02:38, 2.18MB/s][A
+
+model.safetensors:  69%|██████▉   | 769M/1.11G [05:24<03:24, 1.68MB/s][A
+
+model.safetensors:  69%|██████▉   | 770M/1.11G [05:24<03:02, 1.88MB/s][A
+
+model.safetensors:  69%|██████▉   | 771M/1.11G [05:24<02:30, 2.27MB/s][A
+
+model.safetensors:  69%|██████▉   | 772M/1.11G [05:26<04:11, 1.35MB/s][A
+
+model.safetensors:  69%|██████▉   | 773M/1.11G [05:26<03:16, 1.72MB/s][A
+
+model.safetensors:  70%|██████▉   | 774M/1.11G [05:26<02:46, 2.03MB/s][A
+
+model.safetensors:  70%|██████▉   | 775M/1.11G [05:27<02:27, 2.28MB/s][A
+
+model.safetensors:  70%|██████▉   | 776M/1.11G [05:27<02:44, 2.04MB/s][A
+
+model.safetensors:  70%|██████▉   | 777M/1.11G [05:28<02:44, 2.03MB/s][A
+
+model.safetensors:  70%|██████▉   | 778M/1.11G [05:28<02:53, 1.93MB/s][A
+
+model.safetensors:  70%|███████   | 779M/1.11G [05:29<03:28, 1.60MB/s][A
+
+model.safetensors:  70%|███████   | 780M/1.11G [05:31<04:27, 1.24MB/s][A
+
+model.safetensors:  70%|███████   | 781M/1.11G [05:32<06:00, 917kB/s] [A
+
+model.safetensors:  70%|███████   | 782M/1.11G [05:33<04:30, 1.22MB/s][A
+
+model.safetensors:  70%|███████   | 783M/1.11G [05:33<03:34, 1.54MB/s][A
+
+model.safetensors:  71%|███████   | 784M/1.11G [05:33<02:53, 1.89MB/s][A
+
+model.safetensors:  71%|███████   | 785M/1.11G [05:33<02:24, 2.25MB/s][A
+
+model.safetensors:  71%|███████   | 786M/1.11G [05:34<02:21, 2.30MB/s][A
+
+model.safetensors:  71%|███████   | 787M/1.11G [05:35<02:40, 2.03MB/s][A
+
+model.safetensors:  71%|███████   | 789M/1.11G [05:36<04:18, 1.25MB/s][A
+
+model.safetensors:  71%|███████   | 790M/1.11G [05:37<03:33, 1.51MB/s][A
+
+model.safetensors:  71%|███████   | 791M/1.11G [05:37<02:39, 2.01MB/s][A
+
+model.safetensors:  71%|███████   | 792M/1.11G [05:37<02:35, 2.07MB/s][A
+
+model.safetensors:  71%|███████▏  | 793M/1.11G [05:37<02:19, 2.29MB/s][A
+
+model.safetensors:  71%|███████▏  | 794M/1.11G [05:39<03:53, 1.36MB/s][A
+
+model.safetensors:  71%|███████▏  | 795M/1.11G [05:39<03:11, 1.66MB/s][A
+
+model.safetensors:  72%|███████▏  | 796M/1.11G [05:40<02:41, 1.96MB/s][A
+
+model.safetensors:  72%|███████▏  | 797M/1.11G [05:40<02:58, 1.76MB/s][A
+
+model.safetensors:  72%|███████▏  | 798M/1.11G [05:41<03:14, 1.61MB/s][A
+
+model.safetensors:  72%|███████▏  | 799M/1.11G [05:41<02:35, 2.01MB/s][A
+
+model.safetensors:  72%|███████▏  | 800M/1.11G [05:42<03:14, 1.61MB/s][A
+
+model.safetensors:  72%|███████▏  | 801M/1.11G [05:43<02:49, 1.84MB/s][A
+
+model.safetensors:  72%|███████▏  | 802M/1.11G [05:43<02:48, 1.84MB/s][A
+
+model.safetensors:  72%|███████▏  | 803M/1.11G [05:44<03:05, 1.67MB/s][A
+
+model.safetensors:  72%|███████▏  | 804M/1.11G [05:44<02:38, 1.94MB/s][A
+
+model.safetensors:  72%|███████▏  | 805M/1.11G [05:45<02:57, 1.73MB/s][A
+
+model.safetensors:  73%|███████▎  | 806M/1.11G [05:46<02:59, 1.70MB/s][A
+
+model.safetensors:  73%|███████▎  | 807M/1.11G [05:46<02:27, 2.07MB/s][A
+
+model.safetensors:  73%|███████▎  | 808M/1.11G [05:47<02:52, 1.76MB/s][A
+
+model.safetensors:  73%|███████▎  | 810M/1.11G [05:47<02:43, 1.85MB/s][A
+
+model.safetensors:  73%|███████▎  | 811M/1.11G [05:50<05:48, 865kB/s] [A
+
+model.safetensors:  73%|███████▎  | 812M/1.11G [05:50<04:28, 1.12MB/s][A
+
+model.safetensors:  73%|███████▎  | 813M/1.11G [05:51<03:27, 1.44MB/s][A
+
+model.safetensors:  73%|███████▎  | 814M/1.11G [05:51<03:20, 1.49MB/s][A
+
+model.safetensors:  73%|███████▎  | 815M/1.11G [05:52<03:44, 1.33MB/s][A
+
+model.safetensors:  73%|███████▎  | 816M/1.11G [05:52<02:53, 1.71MB/s][A
+
+model.safetensors:  73%|███████▎  | 817M/1.11G [05:53<03:11, 1.54MB/s][A
+
+model.safetensors:  74%|███████▎  | 818M/1.11G [05:54<02:55, 1.67MB/s][A
+
+model.safetensors:  74%|███████▎  | 819M/1.11G [05:54<02:21, 2.07MB/s][A
+
+model.safetensors:  74%|███████▎  | 820M/1.11G [05:54<02:08, 2.27MB/s][A
+
+model.safetensors:  74%|███████▍  | 821M/1.11G [05:55<01:51, 2.61MB/s][A
+
+model.safetensors:  74%|███████▍  | 822M/1.11G [05:55<01:52, 2.57MB/s][A
+
+model.safetensors:  74%|███████▍  | 823M/1.11G [05:56<02:14, 2.15MB/s][A
+
+model.safetensors:  74%|███████▍  | 824M/1.11G [05:56<02:18, 2.07MB/s][A
+
+model.safetensors:  74%|███████▍  | 825M/1.11G [05:57<02:18, 2.07MB/s][A
+
+model.safetensors:  74%|███████▍  | 826M/1.11G [05:58<03:34, 1.33MB/s][A
+
+model.safetensors:  74%|███████▍  | 827M/1.11G [05:59<03:25, 1.39MB/s][A
+
+model.safetensors:  74%|███████▍  | 828M/1.11G [05:59<02:50, 1.67MB/s][A
+
+model.safetensors:  75%|███████▍  | 829M/1.11G [06:00<02:46, 1.69MB/s][A
+
+model.safetensors:  75%|███████▍  | 830M/1.11G [06:00<02:10, 2.15MB/s][A
+
+model.safetensors:  75%|███████▍  | 832M/1.11G [06:00<02:05, 2.24MB/s][A
+
+model.safetensors:  75%|███████▍  | 833M/1.11G [06:01<02:04, 2.25MB/s][A
+
+model.safetensors:  75%|███████▍  | 834M/1.11G [06:02<02:42, 1.72MB/s][A
+
+model.safetensors:  75%|███████▌  | 835M/1.11G [06:02<02:42, 1.71MB/s][A
+
+model.safetensors:  75%|███████▌  | 836M/1.11G [06:03<02:07, 2.17MB/s][A
+
+model.safetensors:  75%|███████▌  | 837M/1.11G [06:03<02:01, 2.27MB/s][A
+
+model.safetensors:  75%|███████▌  | 838M/1.11G [06:03<02:02, 2.24MB/s][A
+
+model.safetensors:  75%|███████▌  | 839M/1.11G [06:05<03:02, 1.50MB/s][A
+
+model.safetensors:  76%|███████▌  | 840M/1.11G [06:05<02:19, 1.96MB/s][A
+
+model.safetensors:  76%|███████▌  | 841M/1.11G [06:05<02:07, 2.12MB/s][A
+
+model.safetensors:  76%|███████▌  | 842M/1.11G [06:06<01:54, 2.35MB/s][A
+
+model.safetensors:  76%|███████▌  | 843M/1.11G [06:06<02:24, 1.86MB/s][A
+
+model.safetensors:  76%|███████▌  | 844M/1.11G [06:08<03:31, 1.27MB/s][A
+
+model.safetensors:  76%|███████▌  | 845M/1.11G [06:10<05:06, 872kB/s] [A
+
+model.safetensors:  76%|███████▌  | 846M/1.11G [06:11<04:30, 984kB/s][A
+
+model.safetensors:  76%|███████▌  | 847M/1.11G [06:12<04:26, 993kB/s][A
+
+model.safetensors:  76%|███████▋  | 848M/1.11G [06:12<03:29, 1.26MB/s][A
+
+model.safetensors:  76%|███████▋  | 849M/1.11G [06:12<02:49, 1.55MB/s][A
+
+model.safetensors:  76%|███████▋  | 850M/1.11G [06:13<02:12, 1.98MB/s][A
+
+model.safetensors:  77%|███████▋  | 851M/1.11G [06:13<02:04, 2.09MB/s][A
+
+model.safetensors:  77%|███████▋  | 852M/1.11G [06:14<02:22, 1.82MB/s][A
+
+model.safetensors:  77%|███████▋  | 854M/1.11G [06:14<02:22, 1.82MB/s][A
+
+model.safetensors:  77%|███████▋  | 855M/1.11G [06:15<02:04, 2.07MB/s][A
+
+model.safetensors:  77%|███████▋  | 856M/1.11G [06:15<01:59, 2.15MB/s][A
+
+model.safetensors:  77%|███████▋  | 857M/1.11G [06:16<02:03, 2.06MB/s][A
+
+model.safetensors:  77%|███████▋  | 858M/1.11G [06:16<01:55, 2.20MB/s][A
+
+model.safetensors:  77%|███████▋  | 859M/1.11G [06:17<02:24, 1.75MB/s][A
+
+model.safetensors:  77%|███████▋  | 860M/1.11G [06:17<01:57, 2.15MB/s][A
+
+model.safetensors:  77%|███████▋  | 861M/1.11G [06:19<03:35, 1.17MB/s][A
+
+model.safetensors:  77%|███████▋  | 862M/1.11G [06:20<03:09, 1.32MB/s][A
+
+model.safetensors:  78%|███████▊  | 863M/1.11G [06:20<02:40, 1.55MB/s][A
+
+model.safetensors:  78%|███████▊  | 864M/1.11G [06:20<02:14, 1.85MB/s][A
+
+model.safetensors:  78%|███████▊  | 865M/1.11G [06:21<01:51, 2.21MB/s][A
+
+model.safetensors:  78%|███████▊  | 866M/1.11G [06:21<01:48, 2.28MB/s][A
+
+model.safetensors:  78%|███████▊  | 867M/1.11G [06:21<01:42, 2.40MB/s][A
+
+model.safetensors:  78%|███████▊  | 868M/1.11G [06:22<02:08, 1.89MB/s][A
+
+model.safetensors:  78%|███████▊  | 869M/1.11G [06:25<04:12, 962kB/s] [A
+
+model.safetensors:  78%|███████▊  | 870M/1.11G [06:26<04:57, 813kB/s][A
+
+model.safetensors:  78%|███████▊  | 871M/1.11G [06:26<03:38, 1.10MB/s][A
+
+model.safetensors:  78%|███████▊  | 872M/1.11G [06:27<03:15, 1.23MB/s][A
+
+model.safetensors:  79%|███████▊  | 873M/1.11G [06:28<02:55, 1.36MB/s][A
+
+model.safetensors:  79%|███████▊  | 875M/1.11G [06:28<02:29, 1.59MB/s][A
+
+model.safetensors:  79%|███████▊  | 876M/1.11G [06:28<02:10, 1.82MB/s][A
+
+model.safetensors:  79%|███████▉  | 877M/1.11G [06:29<01:55, 2.04MB/s][A
+
+model.safetensors:  79%|███████▉  | 878M/1.11G [06:29<01:44, 2.25MB/s][A
+
+model.safetensors:  79%|███████▉  | 879M/1.11G [06:31<03:45, 1.03MB/s][A
+
+model.safetensors:  79%|███████▉  | 880M/1.11G [06:32<02:56, 1.32MB/s][A
+
+model.safetensors:  79%|███████▉  | 881M/1.11G [06:32<02:20, 1.65MB/s][A
+
+model.safetensors:  79%|███████▉  | 882M/1.11G [06:32<01:57, 1.96MB/s][A
+
+model.safetensors:  79%|███████▉  | 883M/1.11G [06:33<01:59, 1.91MB/s][A
+
+model.safetensors:  79%|███████▉  | 884M/1.11G [06:33<01:36, 2.37MB/s][A
+
+model.safetensors:  80%|███████▉  | 885M/1.11G [06:34<01:43, 2.19MB/s][A
+
+model.safetensors:  80%|███████▉  | 886M/1.11G [06:35<02:17, 1.64MB/s][A
+
+model.safetensors:  80%|███████▉  | 887M/1.11G [06:36<03:04, 1.22MB/s][A
+
+model.safetensors:  80%|███████▉  | 888M/1.11G [06:36<02:16, 1.64MB/s][A
+
+model.safetensors:  80%|███████▉  | 889M/1.11G [06:36<01:48, 2.05MB/s][A
+
+model.safetensors:  80%|████████  | 890M/1.11G [06:37<01:30, 2.44MB/s][A
+
+model.safetensors:  80%|████████  | 891M/1.11G [06:38<02:03, 1.78MB/s][A
+
+model.safetensors:  80%|████████  | 892M/1.11G [06:38<01:34, 2.32MB/s][A
+
+model.safetensors:  80%|████████  | 893M/1.11G [06:39<02:34, 1.42MB/s][A
+
+model.safetensors:  80%|████████  | 894M/1.11G [06:39<02:02, 1.78MB/s][A
+
+model.safetensors:  81%|████████  | 895M/1.11G [06:40<01:47, 2.01MB/s][A
+
+model.safetensors:  81%|████████  | 897M/1.11G [06:40<01:28, 2.43MB/s][A
+
+model.safetensors:  81%|████████  | 898M/1.11G [06:41<02:29, 1.43MB/s][A
+
+model.safetensors:  81%|████████  | 899M/1.11G [06:42<02:28, 1.43MB/s][A
+
+model.safetensors:  81%|████████  | 900M/1.11G [06:42<01:56, 1.83MB/s][A
+
+model.safetensors:  81%|████████  | 901M/1.11G [06:43<02:11, 1.61MB/s][A
+
+model.safetensors:  81%|████████  | 902M/1.11G [06:45<03:10, 1.11MB/s][A
+
+model.safetensors:  81%|████████  | 903M/1.11G [06:45<02:25, 1.44MB/s][A
+
+model.safetensors:  81%|████████▏ | 904M/1.11G [06:45<01:55, 1.80MB/s][A
+
+model.safetensors:  81%|████████▏ | 905M/1.11G [06:45<01:33, 2.23MB/s][A
+
+model.safetensors:  81%|████████▏ | 906M/1.11G [06:46<01:40, 2.05MB/s][A
+
+model.safetensors:  82%|████████▏ | 907M/1.11G [06:46<01:18, 2.62MB/s][A
+
+model.safetensors:  82%|████████▏ | 908M/1.11G [06:47<01:30, 2.25MB/s][A
+
+model.safetensors:  82%|████████▏ | 909M/1.11G [06:48<02:09, 1.57MB/s][A
+
+model.safetensors:  82%|████████▏ | 910M/1.11G [06:49<02:40, 1.26MB/s][A
+
+model.safetensors:  82%|████████▏ | 911M/1.11G [06:49<02:03, 1.62MB/s][A
+
+model.safetensors:  82%|████████▏ | 912M/1.11G [06:49<01:35, 2.10MB/s][A
+
+model.safetensors:  82%|████████▏ | 913M/1.11G [06:50<01:35, 2.08MB/s][A
+
+model.safetensors:  82%|████████▏ | 914M/1.11G [06:50<01:15, 2.61MB/s][A
+
+model.safetensors:  82%|████████▏ | 915M/1.11G [06:52<02:38, 1.24MB/s][A
+
+model.safetensors:  82%|████████▏ | 916M/1.11G [06:52<01:58, 1.66MB/s][A
+
+model.safetensors:  82%|████████▏ | 918M/1.11G [06:52<01:34, 2.06MB/s][A
+
+model.safetensors:  83%|████████▎ | 919M/1.11G [06:53<01:40, 1.92MB/s][A
+
+model.safetensors:  83%|████████▎ | 920M/1.11G [06:53<01:18, 2.47MB/s][A
+
+model.safetensors:  83%|████████▎ | 921M/1.11G [06:55<02:47, 1.14MB/s][A
+
+model.safetensors:  83%|████████▎ | 922M/1.11G [06:56<02:36, 1.22MB/s][A
+
+model.safetensors:  83%|████████▎ | 923M/1.11G [06:57<02:17, 1.38MB/s][A
+
+model.safetensors:  83%|████████▎ | 924M/1.11G [06:57<01:45, 1.79MB/s][A
+
+model.safetensors:  83%|████████▎ | 925M/1.11G [06:57<01:22, 2.28MB/s][A
+
+model.safetensors:  83%|████████▎ | 926M/1.11G [06:57<01:02, 2.97MB/s][A
+
+model.safetensors:  83%|████████▎ | 927M/1.11G [06:58<01:19, 2.32MB/s][A
+
+model.safetensors:  83%|████████▎ | 928M/1.11G [06:59<01:47, 1.71MB/s][A
+
+model.safetensors:  84%|████████▎ | 929M/1.11G [06:59<01:54, 1.60MB/s][A
+
+model.safetensors:  84%|████████▎ | 930M/1.11G [07:01<02:28, 1.22MB/s][A
+
+model.safetensors:  84%|████████▎ | 931M/1.11G [07:01<01:55, 1.56MB/s][A
+
+model.safetensors:  84%|████████▍ | 932M/1.11G [07:02<01:55, 1.56MB/s][A
+
+model.safetensors:  84%|████████▍ | 933M/1.11G [07:02<01:43, 1.74MB/s][A
+
+model.safetensors:  84%|████████▍ | 934M/1.11G [07:02<01:21, 2.19MB/s][A
+
+model.safetensors:  84%|████████▍ | 935M/1.11G [07:03<01:16, 2.32MB/s][A
+
+model.safetensors:  84%|████████▍ | 936M/1.11G [07:03<01:09, 2.52MB/s][A
+
+model.safetensors:  84%|████████▍ | 937M/1.11G [07:03<01:08, 2.53MB/s][A
+
+model.safetensors:  84%|████████▍ | 938M/1.11G [07:04<01:25, 2.04MB/s][A
+
+model.safetensors:  84%|████████▍ | 940M/1.11G [07:05<01:24, 2.03MB/s][A
+
+model.safetensors:  85%|████████▍ | 941M/1.11G [07:05<01:29, 1.91MB/s][A
+
+model.safetensors:  85%|████████▍ | 942M/1.11G [07:06<01:22, 2.08MB/s][A
+
+model.safetensors:  85%|████████▍ | 943M/1.11G [07:06<01:24, 2.00MB/s][A
+
+model.safetensors:  85%|████████▍ | 944M/1.11G [07:07<01:30, 1.86MB/s][A
+
+model.safetensors:  85%|████████▍ | 945M/1.11G [07:07<01:24, 1.99MB/s][A
+
+model.safetensors:  85%|████████▌ | 946M/1.11G [07:08<01:41, 1.63MB/s][A
+
+model.safetensors:  85%|████████▌ | 947M/1.11G [07:08<01:19, 2.07MB/s][A
+
+model.safetensors:  85%|████████▌ | 948M/1.11G [07:09<01:26, 1.90MB/s][A
+
+model.safetensors:  85%|████████▌ | 949M/1.11G [07:10<01:34, 1.74MB/s][A
+
+model.safetensors:  85%|████████▌ | 950M/1.11G [07:10<01:25, 1.90MB/s][A
+
+model.safetensors:  86%|████████▌ | 951M/1.11G [07:11<01:19, 2.04MB/s][A
+
+model.safetensors:  86%|████████▌ | 952M/1.11G [07:12<02:01, 1.32MB/s][A
+
+model.safetensors:  86%|████████▌ | 953M/1.11G [07:13<01:47, 1.47MB/s][A
+
+model.safetensors:  86%|████████▌ | 954M/1.11G [07:13<01:22, 1.92MB/s][A
+
+model.safetensors:  86%|████████▌ | 955M/1.11G [07:13<01:04, 2.45MB/s][A
+
+model.safetensors:  86%|████████▌ | 956M/1.11G [07:15<02:04, 1.25MB/s][A
+
+model.safetensors:  86%|████████▌ | 957M/1.11G [07:15<01:32, 1.67MB/s][A
+
+model.safetensors:  86%|████████▌ | 958M/1.11G [07:15<01:15, 2.04MB/s][A
+
+model.safetensors:  86%|████████▋ | 959M/1.11G [07:15<01:00, 2.53MB/s][A
+
+model.safetensors:  86%|████████▋ | 960M/1.11G [07:16<01:03, 2.39MB/s][A
+
+model.safetensors:  86%|████████▋ | 962M/1.11G [07:17<01:16, 1.97MB/s][A
+
+model.safetensors:  87%|████████▋ | 963M/1.11G [07:17<01:19, 1.88MB/s][A
+
+model.safetensors:  87%|████████▋ | 964M/1.11G [07:18<01:41, 1.46MB/s][A
+
+model.safetensors:  87%|████████▋ | 965M/1.11G [07:19<01:21, 1.80MB/s][A
+
+model.safetensors:  87%|████████▋ | 966M/1.11G [07:19<01:10, 2.08MB/s][A
+
+model.safetensors:  87%|████████▋ | 967M/1.11G [07:19<00:59, 2.44MB/s][A
+
+model.safetensors:  87%|████████▋ | 968M/1.11G [07:20<01:24, 1.72MB/s][A
+
+model.safetensors:  87%|████████▋ | 969M/1.11G [07:20<01:08, 2.11MB/s][A
+
+model.safetensors:  87%|████████▋ | 970M/1.11G [07:21<01:01, 2.31MB/s][A
+
+model.safetensors:  87%|████████▋ | 971M/1.11G [07:21<01:09, 2.03MB/s][A
+
+model.safetensors:  87%|████████▋ | 972M/1.11G [07:22<01:15, 1.85MB/s][A
+
+model.safetensors:  87%|████████▋ | 973M/1.11G [07:23<01:21, 1.71MB/s][A
+
+model.safetensors:  88%|████████▊ | 974M/1.11G [07:24<01:34, 1.46MB/s][A
+
+model.safetensors:  88%|████████▊ | 975M/1.11G [07:24<01:10, 1.94MB/s][A
+
+model.safetensors:  88%|████████▊ | 976M/1.11G [07:24<00:57, 2.38MB/s][A
+
+model.safetensors:  88%|████████▊ | 977M/1.11G [07:26<01:45, 1.28MB/s][A
+
+model.safetensors:  88%|████████▊ | 978M/1.11G [07:26<01:17, 1.73MB/s][A
+
+model.safetensors:  88%|████████▊ | 979M/1.11G [07:26<00:59, 2.25MB/s][A
+
+model.safetensors:  88%|████████▊ | 980M/1.11G [07:27<01:05, 2.01MB/s][A
+
+model.safetensors:  88%|████████▊ | 981M/1.11G [07:27<00:50, 2.57MB/s][A
+
+model.safetensors:  88%|████████▊ | 983M/1.11G [07:28<01:27, 1.48MB/s][A
+
+model.safetensors:  88%|████████▊ | 984M/1.11G [07:29<01:11, 1.80MB/s][A
+
+model.safetensors:  89%|████████▊ | 985M/1.11G [07:29<00:54, 2.36MB/s][A
+
+model.safetensors:  89%|████████▊ | 986M/1.11G [07:29<00:55, 2.29MB/s][A
+
+model.safetensors:  89%|████████▊ | 987M/1.11G [07:30<00:56, 2.24MB/s][A
+
+model.safetensors:  89%|████████▉ | 988M/1.11G [07:31<01:10, 1.76MB/s][A
+
+model.safetensors:  89%|████████▉ | 989M/1.11G [07:31<00:57, 2.13MB/s][A
+
+model.safetensors:  89%|████████▉ | 990M/1.11G [07:32<01:36, 1.27MB/s][A
+
+model.safetensors:  89%|████████▉ | 991M/1.11G [07:34<02:15, 894kB/s] [A
+
+model.safetensors:  89%|████████▉ | 992M/1.11G [07:35<01:42, 1.18MB/s][A
+
+model.safetensors:  89%|████████▉ | 993M/1.11G [07:35<01:18, 1.51MB/s][A
+
+model.safetensors:  89%|████████▉ | 994M/1.11G [07:35<01:11, 1.65MB/s][A
+
+model.safetensors:  89%|████████▉ | 995M/1.11G [07:36<01:00, 1.95MB/s][A
+
+model.safetensors:  90%|████████▉ | 996M/1.11G [07:36<00:55, 2.09MB/s][A
+
+model.safetensors:  90%|████████▉ | 997M/1.11G [07:37<01:01, 1.88MB/s][A
+
+model.safetensors:  90%|████████▉ | 998M/1.11G [07:37<00:52, 2.19MB/s][A
+
+model.safetensors:  90%|████████▉ | 999M/1.11G [07:38<00:57, 1.96MB/s][A
+
+model.safetensors:  90%|████████▉ | 1.00G/1.11G [07:38<00:57, 1.95MB/s][A
+
+model.safetensors:  90%|█████████ | 1.00G/1.11G [07:39<00:53, 2.06MB/s][A
+
+model.safetensors:  90%|█████████ | 1.00G/1.11G [07:41<01:57, 935kB/s] [A
+
+model.safetensors:  90%|█████████ | 1.00G/1.11G [07:42<01:29, 1.22MB/s][A
+
+model.safetensors:  90%|█████████ | 1.00G/1.11G [07:42<01:12, 1.49MB/s][A
+
+model.safetensors:  90%|█████████ | 1.01G/1.11G [07:42<00:55, 1.93MB/s][A
+
+model.safetensors:  91%|█████████ | 1.01G/1.11G [07:42<00:44, 2.38MB/s][A
+
+model.safetensors:  91%|█████████ | 1.01G/1.11G [07:43<01:06, 1.58MB/s][A
+
+model.safetensors:  91%|█████████ | 1.01G/1.11G [07:45<01:22, 1.26MB/s][A
+
+model.safetensors:  91%|█████████ | 1.01G/1.11G [07:45<01:00, 1.68MB/s][A
+
+model.safetensors:  91%|█████████ | 1.01G/1.11G [07:45<00:45, 2.21MB/s][A
+
+model.safetensors:  91%|█████████ | 1.01G/1.11G [07:45<00:35, 2.82MB/s][A
+
+model.safetensors:  91%|█████████ | 1.01G/1.11G [07:46<00:44, 2.25MB/s][A
+
+model.safetensors:  91%|█████████ | 1.01G/1.11G [07:46<00:44, 2.19MB/s][A
+
+model.safetensors:  91%|█████████▏| 1.02G/1.11G [07:47<00:44, 2.17MB/s][A
+
+model.safetensors:  91%|█████████▏| 1.02G/1.11G [07:47<00:45, 2.12MB/s][A
+
+model.safetensors:  91%|█████████▏| 1.02G/1.11G [07:48<00:57, 1.67MB/s][A
+
+model.safetensors:  92%|█████████▏| 1.02G/1.11G [07:48<00:46, 2.03MB/s][A
+
+model.safetensors:  92%|█████████▏| 1.02G/1.11G [07:49<00:46, 1.98MB/s][A
+
+model.safetensors:  92%|█████████▏| 1.02G/1.11G [07:50<00:48, 1.91MB/s][A
+
+model.safetensors:  92%|█████████▏| 1.02G/1.11G [07:51<00:58, 1.54MB/s][A
+
+model.safetensors:  92%|█████████▏| 1.02G/1.11G [07:51<00:44, 2.00MB/s][A
+
+model.safetensors:  92%|█████████▏| 1.02G/1.11G [07:51<00:41, 2.12MB/s][A
+
+model.safetensors:  92%|█████████▏| 1.02G/1.11G [07:52<00:54, 1.60MB/s][A
+
+model.safetensors:  92%|█████████▏| 1.03G/1.11G [07:52<00:41, 2.10MB/s][A
+
+model.safetensors:  92%|█████████▏| 1.03G/1.11G [07:53<00:55, 1.54MB/s][A
+
+model.safetensors:  92%|█████████▏| 1.03G/1.11G [07:54<00:50, 1.66MB/s][A
+
+model.safetensors:  92%|█████████▏| 1.03G/1.11G [07:54<00:41, 2.03MB/s][A
+
+model.safetensors:  93%|█████████▎| 1.03G/1.11G [07:54<00:34, 2.41MB/s][A
+
+model.safetensors:  93%|█████████▎| 1.03G/1.11G [07:55<00:42, 1.92MB/s][A
+
+model.safetensors:  93%|█████████▎| 1.03G/1.11G [07:56<00:38, 2.10MB/s][A
+
+model.safetensors:  93%|█████████▎| 1.03G/1.11G [07:56<00:38, 2.06MB/s][A
+
+model.safetensors:  93%|█████████▎| 1.03G/1.11G [07:57<00:48, 1.61MB/s][A
+
+model.safetensors:  93%|█████████▎| 1.03G/1.11G [07:57<00:40, 1.92MB/s][A
+
+model.safetensors:  93%|█████████▎| 1.04G/1.11G [07:58<00:37, 2.03MB/s][A
+
+model.safetensors:  93%|█████████▎| 1.04G/1.11G [07:59<00:40, 1.85MB/s][A
+
+model.safetensors:  93%|█████████▎| 1.04G/1.11G [07:59<00:44, 1.66MB/s][A
+
+model.safetensors:  93%|█████████▎| 1.04G/1.11G [08:00<00:40, 1.79MB/s][A
+
+model.safetensors:  94%|█████████▎| 1.04G/1.11G [08:00<00:35, 2.02MB/s][A
+
+model.safetensors:  94%|█████████▎| 1.04G/1.11G [08:01<00:32, 2.15MB/s][A
+
+model.safetensors:  94%|█████████▎| 1.04G/1.11G [08:01<00:39, 1.79MB/s][A
+
+model.safetensors:  94%|█████████▍| 1.04G/1.11G [08:02<00:35, 1.92MB/s][A
+
+model.safetensors:  94%|█████████▍| 1.04G/1.11G [08:03<00:42, 1.58MB/s][A
+
+model.safetensors:  94%|█████████▍| 1.05G/1.11G [08:03<00:35, 1.86MB/s][A
+
+model.safetensors:  94%|█████████▍| 1.05G/1.11G [08:04<00:35, 1.86MB/s][A
+
+model.safetensors:  94%|█████████▍| 1.05G/1.11G [08:05<00:47, 1.35MB/s][A
+
+model.safetensors:  94%|█████████▍| 1.05G/1.11G [08:05<00:38, 1.67MB/s][A
+
+model.safetensors:  94%|█████████▍| 1.05G/1.11G [08:05<00:28, 2.22MB/s][A
+
+model.safetensors:  94%|█████████▍| 1.05G/1.11G [08:07<00:54, 1.14MB/s][A
+
+model.safetensors:  95%|█████████▍| 1.05G/1.11G [08:09<01:01, 980kB/s] [A
+
+model.safetensors:  95%|█████████▍| 1.05G/1.11G [08:09<00:45, 1.30MB/s][A
+
+model.safetensors:  95%|█████████▍| 1.05G/1.11G [08:09<00:33, 1.74MB/s][A
+
+model.safetensors:  95%|█████████▍| 1.05G/1.11G [08:09<00:26, 2.18MB/s][A
+
+model.safetensors:  95%|█████████▍| 1.06G/1.11G [08:10<00:26, 2.10MB/s][A
+
+model.safetensors:  95%|█████████▌| 1.06G/1.11G [08:11<00:36, 1.53MB/s][A
+
+model.safetensors:  95%|█████████▌| 1.06G/1.11G [08:11<00:28, 1.88MB/s][A
+
+model.safetensors:  95%|█████████▌| 1.06G/1.11G [08:12<00:29, 1.78MB/s][A
+
+model.safetensors:  95%|█████████▌| 1.06G/1.11G [08:13<00:38, 1.34MB/s][A
+
+model.safetensors:  95%|█████████▌| 1.06G/1.11G [08:13<00:29, 1.73MB/s][A
+
+model.safetensors:  96%|█████████▌| 1.06G/1.11G [08:13<00:22, 2.20MB/s][A
+
+model.safetensors:  96%|█████████▌| 1.06G/1.11G [08:14<00:19, 2.50MB/s][A
+
+model.safetensors:  96%|█████████▌| 1.06G/1.11G [08:14<00:22, 2.16MB/s][A
+
+model.safetensors:  96%|█████████▌| 1.07G/1.11G [08:15<00:20, 2.33MB/s][A
+
+model.safetensors:  96%|█████████▌| 1.07G/1.11G [08:16<00:27, 1.68MB/s][A
+
+model.safetensors:  96%|█████████▌| 1.07G/1.11G [08:16<00:22, 2.03MB/s][A
+
+model.safetensors:  96%|█████████▌| 1.07G/1.11G [08:18<00:36, 1.19MB/s][A
+
+model.safetensors:  96%|█████████▌| 1.07G/1.11G [08:18<00:30, 1.40MB/s][A
+
+model.safetensors:  96%|█████████▋| 1.07G/1.11G [08:19<00:25, 1.64MB/s][A
+
+model.safetensors:  96%|█████████▋| 1.07G/1.11G [08:19<00:19, 2.11MB/s][A
+
+model.safetensors:  96%|█████████▋| 1.07G/1.11G [08:19<00:19, 2.04MB/s][A
+
+model.safetensors:  97%|█████████▋| 1.07G/1.11G [08:20<00:18, 2.13MB/s][A
+
+model.safetensors:  97%|█████████▋| 1.07G/1.11G [08:20<00:16, 2.32MB/s][A
+
+model.safetensors:  97%|█████████▋| 1.08G/1.11G [08:22<00:27, 1.32MB/s][A
+
+model.safetensors:  97%|█████████▋| 1.08G/1.11G [08:22<00:21, 1.63MB/s][A
+
+model.safetensors:  97%|█████████▋| 1.08G/1.11G [08:22<00:16, 2.13MB/s][A
+
+model.safetensors:  97%|█████████▋| 1.08G/1.11G [08:22<00:12, 2.68MB/s][A
+
+model.safetensors:  97%|█████████▋| 1.08G/1.11G [08:23<00:12, 2.58MB/s][A
+
+model.safetensors:  97%|█████████▋| 1.08G/1.11G [08:24<00:15, 2.03MB/s][A
+
+model.safetensors:  97%|█████████▋| 1.08G/1.11G [08:24<00:13, 2.29MB/s][A
+
+model.safetensors:  97%|█████████▋| 1.08G/1.11G [08:25<00:17, 1.69MB/s][A
+
+model.safetensors:  97%|█████████▋| 1.08G/1.11G [08:25<00:13, 2.08MB/s][A
+
+model.safetensors:  98%|█████████▊| 1.09G/1.11G [08:26<00:13, 2.02MB/s][A
+
+model.safetensors:  98%|█████████▊| 1.09G/1.11G [08:26<00:12, 2.04MB/s][A
+
+model.safetensors:  98%|█████████▊| 1.09G/1.11G [08:27<00:12, 1.95MB/s][A
+
+model.safetensors:  98%|█████████▊| 1.09G/1.11G [08:27<00:12, 1.92MB/s][A
+
+model.safetensors:  98%|█████████▊| 1.09G/1.11G [08:28<00:12, 1.76MB/s][A
+
+model.safetensors:  98%|█████████▊| 1.09G/1.11G [08:28<00:11, 1.92MB/s][A
+
+model.safetensors:  98%|█████████▊| 1.09G/1.11G [08:29<00:10, 1.95MB/s][A
+
+model.safetensors:  98%|█████████▊| 1.09G/1.11G [08:30<00:11, 1.68MB/s][A
+
+model.safetensors:  98%|█████████▊| 1.09G/1.11G [08:30<00:09, 1.89MB/s][A
+
+model.safetensors:  98%|█████████▊| 1.09G/1.11G [08:31<00:11, 1.57MB/s][A
+
+model.safetensors:  99%|█████████▊| 1.10G/1.11G [08:31<00:08, 1.95MB/s][A
+
+model.safetensors:  99%|█████████▊| 1.10G/1.11G [08:32<00:07, 1.99MB/s][A
+
+model.safetensors:  99%|█████████▊| 1.10G/1.11G [08:32<00:07, 1.96MB/s][A
+
+model.safetensors:  99%|█████████▉| 1.10G/1.11G [08:33<00:07, 1.73MB/s][A
+
+model.safetensors:  99%|█████████▉| 1.10G/1.11G [08:34<00:06, 1.99MB/s][A
+
+model.safetensors:  99%|█████████▉| 1.10G/1.11G [08:35<00:08, 1.34MB/s][A
+
+model.safetensors:  99%|█████████▉| 1.10G/1.11G [08:35<00:04, 2.10MB/s][A
+
+model.safetensors:  99%|█████████▉| 1.10G/1.11G [08:36<00:03, 2.23MB/s][A
+
+model.safetensors:  99%|█████████▉| 1.11G/1.11G [08:37<00:04, 1.52MB/s][A
+
+model.safetensors:  99%|█████████▉| 1.11G/1.11G [08:37<00:03, 1.87MB/s][A
+
+model.safetensors: 100%|█████████▉| 1.11G/1.11G [08:37<00:02, 2.27MB/s][A
+
+model.safetensors: 100%|█████████▉| 1.11G/1.11G [08:38<00:02, 1.81MB/s][A
+
+model.safetensors: 100%|█████████▉| 1.11G/1.11G [08:39<00:01, 2.08MB/s][A
+
+model.safetensors: 100%|█████████▉| 1.11G/1.11G [08:39<00:00, 1.80MB/s][A
+
+model.safetensors: 100%|█████████▉| 1.11G/1.11G [08:40<00:00, 2.09MB/s][A
+
+model.safetensors: 100%|██████████| 1.11G/1.11G [08:43<00:00, 731kB/s] [A
+
+                                                                      [A
+Downloading: 100%|██████████| 5/5 [08:53<00:00, 106.70s/file]
+Downloading: 100%|██████████| 5/5 [08:53<00:00, 106.70s/file]
+OK L2_law\models\models\BAAI--bge-reranker-base\snapshots\master

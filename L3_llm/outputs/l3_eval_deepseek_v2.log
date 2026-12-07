@@ -1,0 +1,37 @@
+﻿provider=deepseek model=deepseek-flash base_url=https://api.deepseek.com
+eval rows=125
+
+=== no_rag ===
+[no_rag] 20/125
+[no_rag] 40/125
+[no_rag] 60/125
+[no_rag] 80/125
+[no_rag] 100/125
+[no_rag] 120/125
+no_rag: F1 0.9102 P 0.8444 R 0.987 type 0.824 json 1.0 ref None ev 1.0 2.94s
+
+=== rag_k3 ===
+[rag_k3] 20/125
+[rag_k3] 40/125
+[rag_k3] 60/125
+[rag_k3] 80/125
+[rag_k3] 100/125
+[rag_k3] 120/125
+rag_k3: F1 0.9367 P 0.9136 R 0.961 type 0.864 json 0.992 ref 0.9868 ev 1.0 3.56s
+
+=== rag_k5 ===
+[rag_k5] 20/125
+[rag_k5] 40/125
+[rag_k5] 60/125
+[rag_k5] 80/125
+[rag_k5] 100/125
+[rag_k5] 120/125
+rag_k5: F1 0.9325 P 0.8837 R 0.987 type 0.864 json 1.0 ref 0.8795 ev 1.0 3.17s
+
+=== L3 基线对比（全量 125 条真实条款，deepseek-flash）===
+config         F1      P      R   type   json    ref     ev    lat
+no_rag     0.910 0.844 0.987 0.824 1.000   -   1.000   2.9s
+rag_k3     0.937 0.914 0.961 0.864 0.992 0.987 1.000   3.6s
+rag_k5     0.932 0.884 0.987 0.864 1.000 0.879 1.000   3.2s
+
+report -> D:\基于NIL与RAG的劳动合同风险识别方法研究\L3_llm\outputs\l3_baselines_report_deepseek.json

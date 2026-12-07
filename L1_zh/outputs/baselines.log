@@ -1,0 +1,11 @@
+﻿lodo docs=8 real=85 train_total=986
+B1a done
+B1b done
+
+=== LODO 对比（均值±标准差）===
+B0 永远判风险                   F1 0.724±0.232  P 0.610  R 1.000
+B1a TF-IDF + LR            F1 0.796±0.193  P 0.791  R 0.880
+B1b bge + LR               F1 0.821±0.189  P 0.754  R 0.964
+B3 中文 RoBERTa + LoRA       F1 0.870±0.091  P 0.844  R 0.914
+
+report -> D:\基于NIL与RAG的劳动合同风险识别方法研究\L1_zh\outputs\baselines_report.json

@@ -1,0 +1,175 @@
+{
+  "eval_rows": 125,
+  "provider": "deepseek",
+  "model": "deepseek-flash",
+  "retriever": "dense",
+  "type_top_n": 0,
+  "type_driven": false,
+  "configs": {
+    "no_rag": {
+      "top_k": null,
+      "overall": {
+        "n": 125,
+        "json_valid_rate": 0.992,
+        "precision": 0.8621,
+        "recall": 0.974,
+        "f1": 0.9146,
+        "type_exact": 0.864,
+        "type_acc_on_risk": 0.9351,
+        "ref_valid_rate": null,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 3.37,
+        "gold_type_in_candidates": null
+      },
+      "train": {
+        "n": 85,
+        "json_valid_rate": 0.9882,
+        "precision": 0.8621,
+        "recall": 0.9804,
+        "f1": 0.9174,
+        "type_exact": 0.8588,
+        "type_acc_on_risk": 0.9216,
+        "ref_valid_rate": null,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 3.24,
+        "gold_type_in_candidates": null
+      },
+      "dev": {
+        "n": 20,
+        "json_valid_rate": 1.0,
+        "precision": 0.8125,
+        "recall": 1.0,
+        "f1": 0.8966,
+        "type_exact": 0.85,
+        "type_acc_on_risk": 1.0,
+        "ref_valid_rate": null,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 3.24,
+        "gold_type_in_candidates": null
+      },
+      "test": {
+        "n": 20,
+        "json_valid_rate": 1.0,
+        "precision": 0.9231,
+        "recall": 0.9231,
+        "f1": 0.9231,
+        "type_exact": 0.9,
+        "type_acc_on_risk": 0.9231,
+        "ref_valid_rate": null,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 4.02,
+        "gold_type_in_candidates": null
+      }
+    },
+    "rag_k3": {
+      "top_k": 3,
+      "overall": {
+        "n": 125,
+        "json_valid_rate": 0.984,
+        "precision": 0.8824,
+        "recall": 0.974,
+        "f1": 0.9259,
+        "type_exact": 0.856,
+        "type_acc_on_risk": 0.8961,
+        "ref_valid_rate": 1.0,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 4.87,
+        "gold_type_in_candidates": null
+      },
+      "train": {
+        "n": 85,
+        "json_valid_rate": 0.9882,
+        "precision": 0.9434,
+        "recall": 0.9804,
+        "f1": 0.9615,
+        "type_exact": 0.8941,
+        "type_acc_on_risk": 0.8824,
+        "ref_valid_rate": 1.0,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 4.88,
+        "gold_type_in_candidates": null
+      },
+      "dev": {
+        "n": 20,
+        "json_valid_rate": 0.95,
+        "precision": 0.75,
+        "recall": 0.9231,
+        "f1": 0.8276,
+        "type_exact": 0.7,
+        "type_acc_on_risk": 0.8462,
+        "ref_valid_rate": 1.0,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 5.92,
+        "gold_type_in_candidates": null
+      },
+      "test": {
+        "n": 20,
+        "json_valid_rate": 1.0,
+        "precision": 0.8125,
+        "recall": 1.0,
+        "f1": 0.8966,
+        "type_exact": 0.85,
+        "type_acc_on_risk": 1.0,
+        "ref_valid_rate": 1.0,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 3.81,
+        "gold_type_in_candidates": null
+      }
+    },
+    "rag_k5": {
+      "top_k": 5,
+      "overall": {
+        "n": 125,
+        "json_valid_rate": 0.984,
+        "precision": 0.8605,
+        "recall": 0.961,
+        "f1": 0.908,
+        "type_exact": 0.84,
+        "type_acc_on_risk": 0.8961,
+        "ref_valid_rate": 0.9885,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 44.17,
+        "gold_type_in_candidates": null
+      },
+      "train": {
+        "n": 85,
+        "json_valid_rate": 0.9765,
+        "precision": 0.8727,
+        "recall": 0.9412,
+        "f1": 0.9057,
+        "type_exact": 0.8471,
+        "type_acc_on_risk": 0.8824,
+        "ref_valid_rate": 0.9815,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 4.75,
+        "gold_type_in_candidates": null
+      },
+      "dev": {
+        "n": 20,
+        "json_valid_rate": 1.0,
+        "precision": 0.8125,
+        "recall": 1.0,
+        "f1": 0.8966,
+        "type_exact": 0.8,
+        "type_acc_on_risk": 0.9231,
+        "ref_valid_rate": 1.0,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 125.97,
+        "gold_type_in_candidates": null
+      },
+      "test": {
+        "n": 20,
+        "json_valid_rate": 1.0,
+        "precision": 0.8667,
+        "recall": 1.0,
+        "f1": 0.9286,
+        "type_exact": 0.85,
+        "type_acc_on_risk": 0.9231,
+        "ref_valid_rate": 1.0,
+        "evidence_hit_rate": 1.0,
+        "avg_latency_s": 129.88,
+        "gold_type_in_candidates": null
+      }
+    }
+  }
+}

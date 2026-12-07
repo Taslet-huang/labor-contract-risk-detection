@@ -1,0 +1,37 @@
+﻿provider=mimo model=mimo-v2.6-flash base_url=https://api.xiaomimimo.com/v1
+eval rows=125
+
+=== no_rag ===
+[no_rag] 20/125
+[no_rag] 40/125
+[no_rag] 60/125
+[no_rag] 80/125
+[no_rag] 100/125
+[no_rag] 120/125
+no_rag: F1 0.9259 P 0.8824 R 0.974 type 0.808 json 1.0 ref None ev 1.0 9.44s
+
+=== rag_k3 ===
+[rag_k3] 20/125
+[rag_k3] 40/125
+[rag_k3] 60/125
+[rag_k3] 80/125
+[rag_k3] 100/125
+[rag_k3] 120/125
+rag_k3: F1 0.9308 P 0.9024 R 0.961 type 0.84 json 1.0 ref 0.3971 ev 0.9878 10.64s
+
+=== rag_k5 ===
+[rag_k5] 20/125
+[rag_k5] 40/125
+[rag_k5] 60/125
+[rag_k5] 80/125
+[rag_k5] 100/125
+[rag_k5] 120/125
+rag_k5: F1 0.9268 P 0.8736 R 0.987 type 0.848 json 1.0 ref 0.4459 ev 1.0 10.45s
+
+=== L3 基线对比（全量 125 条真实条款，mimo-v2.6-flash）===
+config         F1      P      R   type   json    ref     ev    lat
+no_rag     0.926 0.882 0.974 0.808 1.000   -   1.000   9.4s
+rag_k3     0.931 0.902 0.961 0.840 1.000 0.397 0.988  10.6s
+rag_k5     0.927 0.874 0.987 0.848 1.000 0.446 1.000  10.4s
+
+report -> D:\基于NIL与RAG的劳动合同风险识别方法研究\L3_llm\outputs\l3_baselines_report_mimo.json

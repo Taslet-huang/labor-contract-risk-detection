@@ -1,0 +1,46 @@
+{
+  "contract": {
+    "contract_id": "Contract_00011",
+    "title": "《即时配送平台服务合作协议》",
+    "category": "即时物流",
+    "split": "test"
+  },
+  "prediction": {
+    "risk_level": "无风险",
+    "has_risk": false,
+    "risk_score": 0.0001,
+    "dominant_types": 1,
+    "rule": {
+      "none_threshold": 0.3,
+      "dominant_rel": 0.8,
+      "high_dominant_types": 3
+    },
+    "top_k": 3
+  },
+  "risk_types": [],
+  "risk_clauses": [],
+  "audit": {
+    "contract_id": "Contract_00011",
+    "gold_level": "无风险",
+    "pred_level": "无风险",
+    "pred_score": 0.0001,
+    "pred_types": [],
+    "status": "pass",
+    "global_issues": [],
+    "clauses": [],
+    "citations": {
+      "n": 0,
+      "valid": 0,
+      "in_scope": 0
+    }
+  },
+  "meta": {
+    "weights": "L1_zh/outputs/nfec_base_lora",
+    "retriever": "bge-small-zh-v1.5/faiss",
+    "law_k": 5,
+    "citation_pool": "type_law_refs",
+    "rag": true,
+    "type_rule": "keyword_weighted",
+    "type_rel_threshold": 0.35
+  }
+}

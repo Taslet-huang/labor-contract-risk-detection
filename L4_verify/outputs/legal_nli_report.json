@@ -1,0 +1,72 @@
+{
+  "data": "D:\\基于NIL与RAG的劳动合同风险识别方法研究\\L4_verify\\data\\nli_pairs_deepseek.jsonl",
+  "weights": "L4_verify\\models\\legal_nli",
+  "seed": 42,
+  "epochs": 5,
+  "max_len": 512,
+  "best_epoch": 3,
+  "class_weight": 3.1111,
+  "threshold": 0.6,
+  "dev": {
+    "n": 62,
+    "pos_rate": 0.2581,
+    "threshold": 0.6,
+    "precision": 0.625,
+    "recall": 0.9375,
+    "f1": 0.75,
+    "accuracy": 0.8387,
+    "auc": 0.8696
+  },
+  "test": {
+    "n": 65,
+    "pos_rate": 0.2462,
+    "threshold": 0.6,
+    "precision": 0.5172,
+    "recall": 0.9375,
+    "f1": 0.6667,
+    "accuracy": 0.7692,
+    "auc": 0.9069
+  },
+  "test_at_0.5": {
+    "n": 65,
+    "pos_rate": 0.2462,
+    "threshold": 0.5,
+    "precision": 0.5333,
+    "recall": 1.0,
+    "f1": 0.6957,
+    "accuracy": 0.7846,
+    "auc": 0.9069
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6969,
+      "dev_f1_at_0.5": 0.4444,
+      "seconds": 17.4
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5977,
+      "dev_f1_at_0.5": 0.4167,
+      "seconds": 16.7
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3981,
+      "dev_f1_at_0.5": 0.6818,
+      "seconds": 16.8
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3026,
+      "dev_f1_at_0.5": 0.6341,
+      "seconds": 16.5
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1787,
+      "dev_f1_at_0.5": 0.5714,
+      "seconds": 16.6
+    }
+  ]
+}
