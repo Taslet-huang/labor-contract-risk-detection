@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>劳动合同风险识别</title>
+<style>
+  :root {
+    --bg: #f4f5f7;
+    --card: #ffffff;
+    --ink: #16181d;
+    --ink-2: #5c6370;
+    --ink-3: #8b919c;
+    --line: #e6e8ec;
+    --brand: #2f5bea;
+    --brand-soft: #eef2ff;
+    --high: #d92d20;
+    --high-bg: #fef3f2;
+    --mid: #b54708;
+    --mid-bg: #fffaeb;
+    --none: #067647;
+    --none-bg: #ecfdf3;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 56px; }
+  header { padding: 8px 4px 18px; }
+  h1 { margin: 0 0 6px; font-size: 22px; letter-spacing: .5px; }
+  .sub { color: var(--ink-2); font-size: 13px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .pill { background: var(--brand-soft); color: var(--brand); border-radius: 999px; padding: 2px 10px; font-size: 12px; }
+
+  .card { background: var(--card); border-radius: 16px; padding: 16px; box-shadow: 0 1px 2px rgba(16,24,40,.06); margin-bottom: 14px; }
+  .tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; background: #eef0f3; border-radius: 12px; padding: 4px; margin-bottom: 14px; }
+  .tab { border: 0; background: transparent; padding: 9px 4px; border-radius: 9px; font-size: 14px; color: var(--ink-2); cursor: pointer; }
+  .tab.active { background: #fff; color: var(--ink); font-weight: 600; box-shadow: 0 1px 3px rgba(16,24,40,.12); }
+
+  textarea {
+    width: 100%; min-height: 220px; resize: vertical; border: 1px solid var(--line);
+    border-radius: 12px; padding: 12px; font: 14px/1.7 inherit; color: var(--ink); background: #fbfbfc;
+  }
+  textarea:focus { outline: 2px solid var(--brand-soft); border-color: var(--brand); background: #fff; }
+
+  .drop {
+    display: block; width: 100%;
+    border: 1.5px dashed #c9cdd4; border-radius: 12px; padding: 26px 16px; text-align: center;
+    color: var(--ink-2); background: #fbfbfc; cursor: pointer; transition: .15s;
+  }
+  .drop:hover, .drop.over { border-color: var(--brand); background: var(--brand-soft); }
+  .drop strong { display: block; color: var(--ink); margin-bottom: 4px; font-size: 15px; }
+  .drop small { color: var(--ink-3); }
+  .pane { min-height: 220px; display: flex; flex-direction: column; }
+  .pane .drop { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+
+  .row { display: flex; gap: 10px; align-items: center; margin-top: 14px; flex-wrap: wrap; }
+  .row .spacer { flex: 1; }
+  button.primary {
+    flex: 1; min-width: 160px; border: 0; border-radius: 12px; background: var(--brand); color: #fff;
+    padding: 13px 18px; font-size: 15px; font-weight: 600; cursor: pointer;
+  }
+  button.primary:disabled { background: #a8b6e8; cursor: not-allowed; }
+  button.ghost { border: 1px solid var(--line); background: #fff; color: var(--ink-2); border-radius: 12px; padding: 12px 14px; font-size: 14px; cursor: pointer; }
+  button.ghost.sm { padding: 5px 12px; font-size: 12px; border-radius: 999px; }
+  .qr-box { text-align: center; padding: 6px 0 2px; }
+  .qr-box svg { width: 200px; height: 200px; }
+  .qr-url { font-size: 12px; color: var(--ink-3); margin-top: 6px; word-break: break-all; }
+
+  .status { margin-top: 10px; font-size: 13px; color: var(--ink-2); min-height: 18px; }
+  .status.err { color: var(--high); }
+
+  .result { display: none; }
+  .level { display: flex; align-items: center; gap: 14px; padding: 16px; border-radius: 14px; margin-bottom: 14px; }
+  .level .badge { font-size: 20px; font-weight: 700; padding: 8px 16px; border-radius: 12px; background: #fff; white-space: nowrap; }
+  .level .meta { font-size: 13px; color: var(--ink-2); }
+  .level .meta b { font-size: 18px; color: var(--ink); }
+  .level.high { background: var(--high-bg); } .level.high .badge { color: var(--high); }
+  .level.mid { background: var(--mid-bg); } .level.mid .badge { color: var(--mid); }
+  .level.none { background: var(--none-bg); } .level.none .badge { color: var(--none); }
+
+  h2 { font-size: 15px; margin: 0 0 10px; }
+  .type { margin-bottom: 12px; }
+  .type .head { display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 5px; }
+  .type .head span:last-child { color: var(--ink-3); font-size: 12px; }
+  .bar { height: 7px; border-radius: 999px; background: #eef0f3; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--brand); border-radius: 999px; }
+  .type .cl { margin-top: 4px; font-size: 12px; color: var(--ink-3); }
+
+  .clause { border: 1px solid var(--line); border-radius: 12px; padding: 12px; margin-bottom: 10px; }
+  .clause .top { display: flex; justify-content: space-between; font-size: 12px; color: var(--ink-2); margin-bottom: 6px; }
+  .clause .text { font-size: 14px; }
+  .clause .tags { margin: 8px 0 0; display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag { background: var(--brand-soft); color: var(--brand); border-radius: 6px; padding: 2px 8px; font-size: 12px; }
+  .law { margin-top: 10px; padding: 10px; background: #fafbfc; border-radius: 10px; font-size: 13px; }
+  .law .ref { color: var(--brand); font-weight: 600; }
+  .law .body { color: var(--ink-2); margin-top: 3px; }
+  .note { margin-top: 8px; font-size: 12px; color: var(--ink-3); background: #f7f8fa; border-radius: 8px; padding: 7px 10px; }
+
+  .audit { font-size: 13px; color: var(--ink-2); }
+  .audit .ok { color: var(--none); font-weight: 600; }
+  .audit .warn { color: var(--mid); font-weight: 600; }
+  .audit .fail { color: var(--high); font-weight: 600; }
+  .audit ul { margin: 6px 0 0; padding-left: 18px; }
+  .disclaimer { font-size: 12px; color: var(--ink-3); line-height: 1.7; }
+  .hidden { display: none !important; }
+
+  .spinner { display: inline-block; width: 14px; height: 14px; border: 2px solid rgba(255,255,255,.4); border-top-color: #fff; border-radius: 50%; animation: spin .8s linear infinite; vertical-align: -2px; margin-right: 8px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>劳动合同风险识别</h1>
+    <div class="sub">
+      <span>粘贴文本 / PDF / 拍照</span>
+      <span class="pill">本地模型 · 内容不上传第三方</span>
+      <button class="ghost sm" id="btnQr">手机扫码使用</button>
+    </div>
+  </header>
+
+  <div class="card">
+    <div class="tabs">
+      <button class="tab active" data-tab="text">粘贴文本</button>
+      <button class="tab" data-tab="pdf">上传 PDF</button>
+      <button class="tab" data-tab="photo">拍照识别</button>
+    </div>
+
+    <div id="pane-text" class="pane">
+      <textarea id="contractText" placeholder="把合同全文粘贴到这里。支持「第一条」「1.」或纯段落格式，建议包含全部条款。"></textarea>
+    </div>
+
+    <div id="pane-pdf" class="pane hidden">
+      <label class="drop" id="dropPdf">
+        <strong>点击选择 PDF 文件</strong>
+        <small>支持文本型 PDF；扫描件会自动转 OCR，最多 20 页</small>
+        <input type="file" id="filePdf" accept="application/pdf,.pdf" class="hidden">
+      </label>
+    </div>
+
+    <div id="pane-photo" class="pane hidden">
+      <label class="drop" id="dropPhoto">
+        <strong>拍照或选择合同照片</strong>
+        <small>尽量拍正、光线均匀、避免反光遮挡；可上传单页图片</small>
+        <input type="file" id="filePhoto" accept="image/*" class="hidden">
+      </label>
+    </div>
+
+    <div class="row">
+      <button class="ghost" id="btnSample">试试示例</button>
+      <button class="ghost" id="btnClear">清空</button>
+      <span class="spacer"></span>
+      <button class="primary" id="btnAnalyze">开始分析</button>
+    </div>
+    <div class="status" id="status"></div>
+  </div>
+
+  <div class="card hidden" id="qrPanel">
+    <h2>手机扫码使用</h2>
+    <div class="qr-box" id="qrBox"></div>
+    <div class="note">
+      手机需与这台电脑连接同一 WiFi。打不开时，请在 Windows 防火墙中允许 Python 访问「专用网络」。
+      当前仅局域网可用，未对公网开放，合同内容不会离开这台电脑。
+    </div>
+  </div>
+
+  <div class="result" id="result"></div>
+
+  <div class="card disclaimer">
+    结果由条款级模型 + 规则要素 + 法条检索自动生成，仅作风险提示，不构成法律意见。
+    模型对「从属性控制、报酬单方控制、去劳动化」识别较好，对「信息授权、争议管辖」可能误报；
+    高风险召回率约 45%，判为「中/低风险」不代表合同无问题。正式签约前请咨询执业律师。
+  </div>
+</div>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const state = { tab: 'text', busy: false, timer: null };
+
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => (
+    { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
+  ));
+}
+
+function setStatus(msg, isErr) {
+  const el = $('#status');
+  el.textContent = msg || '';
+  el.className = 'status' + (isErr ? ' err' : '');
+}
+
+document.querySelectorAll('.tab').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    state.tab = btn.dataset.tab;
+    document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('active', b === btn));
+    [['text', '#pane-text'], ['pdf', '#pane-pdf'], ['photo', '#pane-photo']]
+      .forEach(([k, sel]) => $(sel).classList.toggle('hidden', k !== state.tab));
+  });
+});
+
+async function extractFile(file) {
+  if (!file) return;
+  if (state.busy) return;
+  state.busy = true;
+  const btn = $('#btnAnalyze');
+  btn.disabled = true;
+  setStatus('正在解析文件…');
+  const fd = new FormData();
+  fd.append('file', file);
+  try {
+    const res = await fetch('/api/extract', { method: 'POST', body: fd });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.detail || '解析失败');
+    $('#contractText').value = data.text;
+    document.querySelector('.tab[data-tab="text"]').click();
+    setStatus(`识别完成（${data.chars} 字，${data.method === 'pdf-text' ? 'PDF 文本层' : 'OCR'}），请检查并修正识别错误后分析`);
+  } catch (err) {
+    setStatus(err.message, true);
+  } finally {
+    state.busy = false;
+    btn.disabled = false;
+  }
+}
+
+$('#filePdf').addEventListener('change', (e) => extractFile(e.target.files[0]));
+$('#filePhoto').addEventListener('change', (e) => extractFile(e.target.files[0]));
+
+['#dropPdf', '#dropPhoto'].forEach((sel) => {
+  const el = $(sel);
+  el.addEventListener('dragover', (e) => { e.preventDefault(); el.classList.add('over'); });
+  el.addEventListener('dragleave', () => el.classList.remove('over'));
+  el.addEventListener('drop', (e) => {
+    e.preventDefault(); el.classList.remove('over');
+    extractFile(e.dataTransfer.files[0]);
+  });
+});
+
+$('#btnSample').addEventListener('click', async () => {
+  setStatus('正在加载示例…');
+  try {
+    const res = await fetch('/api/sample');
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.detail || '示例加载失败');
+    $('#contractText').value = data.text;
+    document.querySelector('.tab[data-tab="text"]').click();
+    setStatus('已填入一份测试集示例合同，点击「开始分析」查看效果');
+  } catch (err) {
+    setStatus(err.message, true);
+  }
+});
+
+$('#btnQr').addEventListener('click', async () => {
+  const panel = $('#qrPanel');
+  if (!panel.classList.contains('hidden')) {
+    panel.classList.add('hidden');
+    return;
+  }
+  setStatus('正在生成二维码…');
+  try {
+    const res = await fetch('/api/qr');
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.detail || '二维码生成失败');
+    $('#qrBox').innerHTML = data.svg + `<div class="qr-url">${esc(data.url)}</div>`;
+    panel.classList.remove('hidden');
+    setStatus('');
+    panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  } catch (err) {
+    setStatus(err.message, true);
+  }
+});
+
+$('#btnClear').addEventListener('click', () => {
+  $('#contractText').value = '';
+  $('#result').style.display = 'none';
+  setStatus('');
+});
+
+const LEVEL_CLS = { '高风险': 'high', '中风险': 'mid', '无风险': 'none' };
+
+function renderResult(d) {
+  const level = d.prediction.risk_level;
+  const cls = LEVEL_CLS[level] || 'mid';
+  const types = d.risk_types || [];
+  const clauses = d.risk_clauses || [];
+
+  let html = `
+    <div class="card">
+      <div class="level ${cls}">
+        <div class="badge">${esc(level)}</div>
+        <div class="meta">
+          条款级风险分 <b>${d.prediction.risk_score.toFixed(2)}</b><br>
+          共 ${d.clause_count} 条条款 · 用时 ${d.elapsed}s
+        </div>
+      </div>`;
+
+  if (types.length) {
+    html += `<h2>风险要素（${types.length}）</h2>`;
+    types.forEach((t) => {
+      const pct = Math.max(6, Math.round(t.score * 100));
+      html += `
+        <div class="type">
+          <div class="head"><span>${esc(t.name)}</span><span>相对得分 ${t.score.toFixed(2)}</span></div>
+          <div class="bar"><i style="width:${pct}%"></i></div>
+          <div class="cl">相关条款：${t.clauses.map((n) => '第' + n + '条').join('、')}</div>
+        </div>`;
+    });
+  } else {
+    html += `<h2>风险要素</h2><div class="status">未识别到明确的风险要素。</div>`;
+  }
+  html += `</div>`;
+
+  if (clauses.length) {
+    html += `<div class="card"><h2>高风险条款（Top ${clauses.length}）</h2>`;
+    clauses.forEach((c) => {
+      html += `
+        <div class="clause">
+          <div class="top"><span>第 ${c.clause_no} 条</span><span>风险分 ${c.score.toFixed(2)}</span></div>
+          <div class="text">${esc(c.text)}</div>
+          ${c.risk_types.length ? `<div class="tags">${c.risk_types.map((n) => `<span class="tag">${esc(n)}</span>`).join('')}</div>` : ''}
+          ${c.risk_types.length === 0 ? '<div class="note">该条款未归入 8 类风险要素，以下法条为向量检索结果，仅供参考。</div>' : ''}
+          ${c.laws.length === 0 ? '<div class="note">暂无可直接对应的法条，建议人工核对。</div>' : ''}
+          ${c.laws.map((l) => `
+            <div class="law">
+              <div class="ref">${esc(l.ref)}${l.law ? ' · ' + esc(l.law) : ''}</div>
+              <div class="body">${esc(l.text)}</div>
+            </div>`).join('')}
+        </div>`;
+    });
+    html += `</div>`;
+  }
+
+  const a = d.audit;
+  const acls = a.status === 'pass' ? 'ok' : (a.status === 'warn' ? 'warn' : 'fail');
+  html += `
+    <div class="card">
+      <h2>审计（L4 规则校验）</h2>
+      <div class="audit">
+        <div>状态：<span class="${acls}">${a.status === 'pass' ? '通过' : a.status === 'warn' ? '有警告' : '未通过'}</span></div>
+        <div>法条引用 ${a.citations.n} 条，可溯源 ${a.citations.valid} 条，落在要素范围内 ${a.citations.in_scope} 条</div>
+        <div class="note">审计通过只表示「风险条款原文与引用法条均可溯源」，不评价法条与条款的匹配是否最贴切；引用仅供检索参考，不构成法律意见。</div>
+        ${a.global_issues.length ? `<ul>${a.global_issues.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+        ${a.clause_issues.length ? `<ul>${a.clause_issues.slice(0, 5).map((x) => `<li>第 ${x.clause_no} 条：${esc(x.issues.join('、'))}</li>`).join('')}</ul>` : ''}
+      </div>
+    </div>`;
+
+  const el = $('#result');
+  el.innerHTML = html;
+  el.style.display = 'block';
+  el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+$('#btnAnalyze').addEventListener('click', async () => {
+  if (state.busy) return;
+  const text = $('#contractText').value.trim();
+  if (text.length < 60) {
+    setStatus('合同文本太短，至少 60 字', true);
+    return;
+  }
+  state.busy = true;
+  const btn = $('#btnAnalyze');
+  btn.disabled = true;
+  btn.innerHTML = '<span class="spinner"></span>分析中';
+  const t0 = Date.now();
+  setStatus('模型推理中，首次约需 10 秒…');
+  state.timer = setInterval(() => {
+    setStatus(`模型推理中… 已用 ${Math.round((Date.now() - t0) / 1000)} 秒`);
+  }, 1000);
+  try {
+    const res = await fetch('/api/analyze', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.detail || '分析失败');
+    setStatus('');
+    renderResult(data);
+  } catch (err) {
+    setStatus(err.message, true);
+  } finally {
+    clearInterval(state.timer);
+    state.busy = false;
+    btn.disabled = false;
+    btn.textContent = '开始分析';
+  }
+});
+</script>
+</body>
+</html>

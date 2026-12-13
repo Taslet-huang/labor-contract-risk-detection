@@ -1,0 +1,6160 @@
+{
+  "reports": 225,
+  "status": {
+    "pass": 225,
+    "warn": 0,
+    "fail": 0
+  },
+  "citations": 1206,
+  "citation_valid_rate": 1.0,
+  "citation_in_scope_rate": 1.0,
+  "results": [
+    {
+      "contract_id": "Contract_00009",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00011",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00015",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0003,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00023",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00034",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00042",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00047",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.6689,
+      "pred_types": [
+        "从属性控制",
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 14,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00055",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00057",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00058",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00066",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0026,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00073",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00081",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00103",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00106",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.7374,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 10,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 14,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00107",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00125",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00126",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00135",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9549,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 17,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 15,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00137",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.8449,
+      "pred_types": [
+        "争议管辖规避"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 14,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 18,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 9,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00138",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9987,
+      "pred_types": [
+        "从属性控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 15,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00145",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.3828,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "单方免责",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 13,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 14,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 15,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00159",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00162",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00171",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.7064,
+      "pred_types": [
+        "从属性控制",
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 14,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 12,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00180",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00181",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00182",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00184",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9872,
+      "pred_types": [
+        "争议管辖规避"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 11,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 16,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 13,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00199",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.2285,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00205",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00206",
+      "gold_level": "中风险",
+      "pred_level": "高风险",
+      "pred_score": 0.6663,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "单方免责",
+        "安全责任转嫁",
+        "报酬单方控制",
+        "解除权失衡"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 12,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00207",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00210",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00213",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00217",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00222",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00225",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00226",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00287",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00291",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00302",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00319",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.3423,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "单方免责",
+        "安全责任转嫁",
+        "报酬单方控制",
+        "解除权失衡"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 8,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00321",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00323",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00325",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.332,
+      "pred_types": [
+        "争议管辖规避"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 12,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 2,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00326",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00338",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00339",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.6663,
+      "pred_types": [
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 14,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 13,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00348",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00350",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00365",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00366",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00367",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00386",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9989,
+      "pred_types": [
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 15,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00393",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9987,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 15,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00396",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9989,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "解除权失衡"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 14,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00403",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00431",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00451",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9987,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 16,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 22,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 9,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00459",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00463",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9994,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 5,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 15,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00466",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.563,
+      "pred_types": [
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 9,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 8,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 15,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00469",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.5151,
+      "pred_types": [
+        "争议管辖规避",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 19,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 13,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 8,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00477",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9989,
+      "pred_types": [
+        "争议管辖规避",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 8,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 12,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00485",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9989,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 24,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00491",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00497",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00507",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00508",
+      "gold_level": "中风险",
+      "pred_level": "高风险",
+      "pred_score": 0.9978,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 15,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 19,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00515",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9989,
+      "pred_types": [
+        "争议管辖规避",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 17,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 22,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 8,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00523",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00526",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.999,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 20,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 23,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 16,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00541",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9819,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 18,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 23,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00549",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00557",
+      "gold_level": "中风险",
+      "pred_level": "高风险",
+      "pred_score": 0.9853,
+      "pred_types": [
+        "从属性控制",
+        "信息强制授权",
+        "单方免责",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 8,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 19,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 23,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00561",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00562",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00567",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.999,
+      "pred_types": [
+        "争议管辖规避",
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 21,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 23,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 15,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00574",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00591",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00595",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9995,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 19,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 22,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00596",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9982,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 18,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 23,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00598",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9995,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 23,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00607",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9994,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 20,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 25,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00612",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9912,
+      "pred_types": [
+        "从属性控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 21,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00616",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9975,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 23,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 8,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00623",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9985,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "单方免责",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 22,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00629",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00637",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00643",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9973,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 17,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 23,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00647",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00649",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9993,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 25,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 29,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00663",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9993,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 29,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 9,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00668",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.995,
+      "pred_types": [
+        "争议管辖规避",
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 20,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00682",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9995,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 19,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00686",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9988,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "单方免责",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 21,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00690",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9997,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "报酬单方控制",
+        "解除权失衡"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 16,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00706",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9975,
+      "pred_types": [
+        "争议管辖规避",
+        "信息强制授权",
+        "安全责任转嫁",
+        "解除权失衡"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 22,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00708",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9986,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 26,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 21,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00711",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9996,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 31,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00740",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9985,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 13,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00747",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9992,
+      "pred_types": [
+        "争议管辖规避",
+        "信息强制授权",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 17,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00750",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9949,
+      "pred_types": [
+        "争议管辖规避",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 19,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 27,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00755",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.7887,
+      "pred_types": [
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 17,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 9,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00757",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9889,
+      "pred_types": [
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 17,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 8,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00761",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00765",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00768",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00772",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00778",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9983,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "解除权失衡"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 28,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 24,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 8,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00780",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00795",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9989,
+      "pred_types": [
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 19,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00798",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.999,
+      "pred_types": [
+        "争议管辖规避",
+        "信息强制授权",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 11,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00799",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00806",
+      "gold_level": "中风险",
+      "pred_level": "高风险",
+      "pred_score": 0.9996,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 24,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00813",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9936,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 33,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00818",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9986,
+      "pred_types": [
+        "信息强制授权",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 21,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 24,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 20,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00823",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9995,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 33,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 28,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00834",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9991,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 9,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 26,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00839",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9995,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 29,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 9,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00865",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.999,
+      "pred_types": [
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 5,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00866",
+      "gold_level": "高风险",
+      "pred_level": "高风险",
+      "pred_score": 0.9992,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 21,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 29,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00871",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00882",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9995,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 17,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00886",
+      "gold_level": "中风险",
+      "pred_level": "高风险",
+      "pred_score": 0.9996,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "单方免责",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 15,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00889",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9968,
+      "pred_types": [
+        "争议管辖规避",
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 30,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 27,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00893",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.999,
+      "pred_types": [
+        "争议管辖规避",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 9,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 30,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00894",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00895",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00902",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9996,
+      "pred_types": [
+        "从属性控制",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 5,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 11,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00905",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9994,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 19,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 16,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00909",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00924",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9995,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "报酬单方控制",
+        "解除权失衡"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 17,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00941",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00954",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9995,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 17,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00958",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9997,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "单方免责",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 6,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00962",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_00966",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.999,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 31,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_00984",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01004",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9986,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "报酬单方控制",
+        "解除权失衡"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 23,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01005",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9996,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 5,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01013",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.8704,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "单方免责",
+        "报酬单方控制",
+        "解除权失衡"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 27,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 24,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 31,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01014",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9983,
+      "pred_types": [
+        "争议管辖规避",
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 31,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 27,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01018",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9995,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 31,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 26,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01026",
+      "gold_level": "高风险",
+      "pred_level": "高风险",
+      "pred_score": 0.9996,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 12,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01028",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.4717,
+      "pred_types": [
+        "报酬单方控制",
+        "解除权失衡"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 28,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 10,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 14,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01029",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9994,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 23,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 28,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01030",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9964,
+      "pred_types": [
+        "争议管辖规避",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 16,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 21,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 17,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01047",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9923,
+      "pred_types": [
+        "争议管辖规避",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 34,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 35,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 11,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01052",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01055",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01060",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01071",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9996,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 24,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01072",
+      "gold_level": "中风险",
+      "pred_level": "高风险",
+      "pred_score": 0.9788,
+      "pred_types": [
+        "争议管辖规避",
+        "信息强制授权",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 19,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01076",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01089",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01091",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01111",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01114",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9987,
+      "pred_types": [
+        "争议管辖规避",
+        "信息强制授权",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 28,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01129",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01135",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9994,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "单方免责"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 21,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 15,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01136",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9991,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 18,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 5,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01138",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9629,
+      "pred_types": [
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 13,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 22,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 8,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01147",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9992,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 31,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 11,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 20,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01148",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9997,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "单方免责"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 5,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01153",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9996,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 5,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 14,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01163",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9992,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 18,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01164",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9987,
+      "pred_types": [
+        "从属性控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 19,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01169",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9798,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "单方免责",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 17,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 25,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 23,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01190",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9994,
+      "pred_types": [
+        "争议管辖规避",
+        "信息强制授权",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 25,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 15,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01193",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9995,
+      "pred_types": [
+        "主体关系去劳动化"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 33,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 25,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01201",
+      "gold_level": "中风险",
+      "pred_level": "高风险",
+      "pred_score": 0.9815,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 23,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 22,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01202",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9996,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 5,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 34,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01206",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9995,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 6,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 27,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01207",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9992,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 19,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01208",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9995,
+      "pred_types": [
+        "争议管辖规避",
+        "信息强制授权",
+        "单方免责"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 5,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01215",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9995,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 26,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01217",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.979,
+      "pred_types": [
+        "争议管辖规避",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 22,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 27,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 24,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01228",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9993,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 26,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 29,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01232",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01236",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9987,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "安全责任转嫁",
+        "解除权失衡"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 20,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 17,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01241",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9995,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 25,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 16,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01245",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9992,
+      "pred_types": [
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 21,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01246",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01247",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01257",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9958,
+      "pred_types": [
+        "争议管辖规避",
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 17,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 18,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01258",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01260",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01264",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9799,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 16,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 14,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01267",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01271",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01276",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01279",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.999,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 5,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01289",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01291",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.7874,
+      "pred_types": [
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 11,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01299",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9969,
+      "pred_types": [
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 9,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 19,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01302",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9991,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 20,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 22,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01308",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9996,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 19,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01315",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9721,
+      "pred_types": [
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 24,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 21,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01316",
+      "gold_level": "无风险",
+      "pred_level": "中风险",
+      "pred_score": 0.3446,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 17,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 8,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 18,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01318",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9996,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "单方免责",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 9,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 10,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01330",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9996,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 21,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01333",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9993,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制",
+        "解除权失衡"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 20,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01343",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9996,
+      "pred_types": [
+        "争议管辖规避",
+        "从属性控制",
+        "信息强制授权",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 4,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 10,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01345",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9995,
+      "pred_types": [
+        "从属性控制",
+        "安全责任转嫁"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 14,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 26,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01346",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01348",
+      "gold_level": "中风险",
+      "pred_level": "中风险",
+      "pred_score": 0.9985,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 29,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 3,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 32,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01353",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01371",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01391",
+      "gold_level": "无风险",
+      "pred_level": "无风险",
+      "pred_score": 0.0001,
+      "pred_types": [],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [],
+      "citations": {
+        "n": 0,
+        "valid": 0,
+        "in_scope": 0
+      }
+    },
+    {
+      "contract_id": "Contract_01396",
+      "gold_level": "高风险",
+      "pred_level": "高风险",
+      "pred_score": 0.3333,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 2,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01403",
+      "gold_level": "高风险",
+      "pred_level": "高风险",
+      "pred_score": 0.3333,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 2,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01411",
+      "gold_level": "高风险",
+      "pred_level": "高风险",
+      "pred_score": 0.3333,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 2,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01417",
+      "gold_level": "高风险",
+      "pred_level": "高风险",
+      "pred_score": 0.3333,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 2,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01430",
+      "gold_level": "高风险",
+      "pred_level": "中风险",
+      "pred_score": 0.3333,
+      "pred_types": [
+        "主体关系去劳动化",
+        "争议管辖规避",
+        "从属性控制",
+        "单方免责",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 2,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01442",
+      "gold_level": "高风险",
+      "pred_level": "高风险",
+      "pred_score": 0.3333,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 2,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01446",
+      "gold_level": "高风险",
+      "pred_level": "高风险",
+      "pred_score": 0.3333,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 2,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01449",
+      "gold_level": "高风险",
+      "pred_level": "高风险",
+      "pred_score": 0.3333,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 2,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01451",
+      "gold_level": "高风险",
+      "pred_level": "高风险",
+      "pred_score": 0.3333,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 2,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01459",
+      "gold_level": "高风险",
+      "pred_level": "高风险",
+      "pred_score": 0.3333,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 2,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01460",
+      "gold_level": "高风险",
+      "pred_level": "高风险",
+      "pred_score": 0.3334,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 5,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01473",
+      "gold_level": "高风险",
+      "pred_level": "高风险",
+      "pred_score": 0.3333,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 2,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01488",
+      "gold_level": "高风险",
+      "pred_level": "高风险",
+      "pred_score": 0.3333,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "安全责任转嫁",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 2,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    },
+    {
+      "contract_id": "Contract_01497",
+      "gold_level": "高风险",
+      "pred_level": "高风险",
+      "pred_score": 0.3333,
+      "pred_types": [
+        "主体关系去劳动化",
+        "从属性控制",
+        "信息强制授权",
+        "报酬单方控制"
+      ],
+      "status": "pass",
+      "global_issues": [],
+      "clauses": [
+        {
+          "clause_no": 7,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 1,
+          "status": "pass",
+          "issues": []
+        },
+        {
+          "clause_no": 2,
+          "status": "pass",
+          "issues": []
+        }
+      ],
+      "citations": {
+        "n": 9,
+        "valid": 9,
+        "in_scope": 9
+      }
+    }
+  ]
+}

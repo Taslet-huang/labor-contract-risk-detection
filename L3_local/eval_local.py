@@ -6,10 +6,12 @@
   - 8 类要素：合同级多标签 micro/macro F1 与完全一致率
   - 致险条款定位：金标风险合同中 Top-1/Top-3 条款是否命中 toxic_clause_nos
   - 法条引用：总数、在语料内比例、落在要素 law_refs 内比例
+  - Self-RAG（--self-rag）：检索门跳过量、纠正次数、未解决数、平均引用数
 
 用法：
   python L3_local/eval_local.py --split test --tag base
   python L3_local/eval_local.py --split test --weights L1_zh/outputs/nfec_rag_lora --tag rag
+  python L3_local/eval_local.py --split test --self-rag --tag selfrag
 """
 
 from __future__ import annotations
@@ -23,7 +25,8 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "L3_local"))
-from pipeline import L1Scorer, LawBook, load_contracts, load_taxonomy, predict_contract  # noqa: E402
+from pipeline import (L1Scorer, LawBook, RetrieveGate, SelfRAGCritic,  # noqa: E402
+                      load_contracts, load_taxonomy, predict_contract)
 
 OUT_DIR = ROOT / "L3_local" / "outputs"
 LEVELS = ["无风险", "中风险", "高风险"]
@@ -73,11 +76,21 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--split", default="test", choices=["dev", "test"])
     parser.add_argument("--weights", default="L1_zh/outputs/nfec_base_lora")
+    parser.add_argument("--base-model", default="chinese-roberta-local")
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--top-k", type=int, default=3)
     parser.add_argument("--law-k", type=int, default=5)
     parser.add_argument("--type-rel", type=float, default=0.35)
+    parser.add_argument("--sem-lambda", type=float, default=0.0)
+    parser.add_argument("--sem-source", default="criteria", choices=["criteria", "law_refs"])
     parser.add_argument("--tag", default="base")
+    parser.add_argument("--self-rag", action="store_true")
+    parser.add_argument("--gate-score-min", type=float, default=0.30)
+    parser.add_argument("--gate-kw-min", type=int, default=1)
+    parser.add_argument("--gate-model", default="")
+    parser.add_argument("--gate-thr", type=float, default=0.5)
+    parser.add_argument("--sim-min", type=float, default=0.40)
+    parser.add_argument("--max-rounds", type=int, default=2)
     parser.add_argument("--save-reports", action="store_true")
     args = parser.parse_args()
 
@@ -89,11 +102,15 @@ def main() -> None:
 
     types, decision = load_taxonomy()
     labels = [t["name"] for t in types]
-    scorer = L1Scorer(args.weights)
+    scorer = L1Scorer(args.weights, args.base_model)
     book = LawBook(args.law_k)
     book.bind_types(types)
+    gate = RetrieveGate(args.gate_score_min, args.gate_kw_min, thr=args.gate_thr,
+                        types=types, model_path=args.gate_model or None) if args.self_rag else None
+    critic = SelfRAGCritic(args.sim_min, args.max_rounds) if args.self_rag else None
 
-    reports = [predict_contract(c, scorer, book, types, decision, args.top_k, args.type_rel)
+    reports = [predict_contract(c, scorer, book, types, decision, args.top_k, args.type_rel,
+                                gate, critic, args.sem_lambda, args.sem_source)
                for c in contracts]
     if args.save_reports:
         out_dir = OUT_DIR / f"reports_{args.tag}"
@@ -124,11 +141,27 @@ def main() -> None:
         hit3 += 1 if set(ranked[:3]) & gold else 0
 
     cites = [law for r in reports for c in r["risk_clauses"] for law in c["laws"]]
+    sr = {"enabled": args.self_rag, "risk_clauses": sum(len(r["risk_clauses"]) for r in reports),
+          "retrieval_calls": 0, "gated_skip": 0, "type_directed": 0, "dense": 0,
+          "corrected": 0, "unresolved": 0, "weak_support": 0,
+          "avg_citations": round(len(cites) / max(len(reports), 1), 4)}
+    for r in reports:
+        stats = r["meta"].get("self_rag", {}).get("stats", {})
+        for k in ("retrieval_calls", "gated_skip", "type_directed", "dense",
+                  "corrected", "unresolved", "weak_support"):
+            sr[k] += stats.get(k, 0)
+    if not args.self_rag:
+        sr = {"enabled": False, "avg_citations": sr["avg_citations"]}
     summary = {
         "split": args.split,
         "n_contracts": len(contracts),
         "config": {"weights": args.weights, "top_k": args.top_k, "law_k": args.law_k,
-                   "type_rel": args.type_rel, "rag": True},
+                   "type_rel": args.type_rel, "rag": True, "self_rag": args.self_rag,
+                   "sem_lambda": args.sem_lambda, "sem_source": args.sem_source,
+                   "gate_score_min": args.gate_score_min if args.self_rag else None,
+                   "gate_kw_min": args.gate_kw_min if args.self_rag else None,
+                   "sim_min": args.sim_min if args.self_rag else None,
+                   "max_rounds": args.max_rounds if args.self_rag else None},
         "level3": level_metrics(gold_level, pred_level),
         "binary": {**prf(tp, fp, fn), "n": len(gold_bin)},
         "types": type_metrics(gold_types, pred_types, labels),
@@ -137,12 +170,14 @@ def main() -> None:
         "citations": {"n": len(cites),
                       "in_scope": round(sum(1 for x in cites if x.get("in_scope")) / len(cites), 4)
                       if cites else 0.0},
+        "self_rag": sr,
     }
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     out = OUT_DIR / f"eval_local_{args.tag}.json"
     out.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps({k: summary[k] for k in ("n_contracts", "level3", "binary", "localization",
-                                              "citations")}, ensure_ascii=False, indent=2), flush=True)
+                                              "citations", "self_rag")},
+                     ensure_ascii=False, indent=2), flush=True)
     print("types micro/macro/exact:", summary["types"]["micro"], summary["types"]["macro_f1"],
           summary["types"]["exact_match"], flush=True)
     print("写入", out, flush=True)

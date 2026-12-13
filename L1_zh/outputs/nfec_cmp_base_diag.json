@@ -1,0 +1,178 @@
+{
+  "weights": "L1_zh\\outputs\\nfec_cmp_base_lora",
+  "rag": false,
+  "dev": {
+    "strict_best": {
+      "precision": 0.9045,
+      "recall": 0.9783,
+      "f1": 0.9399,
+      "tp": 180,
+      "fp": 19,
+      "fn": 4,
+      "n": 2183,
+      "threshold": 0.1
+    },
+    "strict_at_0.5": {
+      "precision": 0.9086,
+      "recall": 0.9728,
+      "f1": 0.9396,
+      "tp": 179,
+      "fp": 18,
+      "fn": 5,
+      "n": 2183
+    },
+    "contract_top3": {
+      "top1": {
+        "precision": 0.9776,
+        "recall": 0.985,
+        "f1": 0.9813,
+        "tp": 131,
+        "fp": 3,
+        "fn": 2,
+        "n": 225,
+        "threshold": 0.1,
+        "localization": {
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "n": 133
+        }
+      },
+      "top3": {
+        "precision": 0.985,
+        "recall": 0.985,
+        "f1": 0.985,
+        "tp": 131,
+        "fp": 2,
+        "fn": 2,
+        "n": 225,
+        "threshold": 0.2,
+        "localization": {
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "n": 133
+        }
+      },
+      "top5": {
+        "precision": 0.985,
+        "recall": 0.985,
+        "f1": 0.985,
+        "tp": 131,
+        "fp": 2,
+        "fn": 2,
+        "n": 225,
+        "threshold": 0.12,
+        "localization": {
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "n": 133
+        }
+      }
+    },
+    "relaxed_best": {
+      "precision": 0.1743,
+      "recall": 0.8641,
+      "f1": 0.2901,
+      "tp": 159,
+      "fp": 753,
+      "fn": 25,
+      "n": 5664,
+      "threshold": 0.94
+    },
+    "relaxed_at_strict_thr": {
+      "precision": 0.1102,
+      "recall": 0.9783,
+      "f1": 0.1981,
+      "tp": 180,
+      "fp": 1453,
+      "fn": 4,
+      "n": 5664
+    }
+  },
+  "test": {
+    "strict_best": {
+      "precision": 0.9556,
+      "recall": 0.9718,
+      "f1": 0.9636,
+      "tp": 172,
+      "fp": 8,
+      "fn": 5,
+      "n": 2213,
+      "threshold": 0.52
+    },
+    "strict_at_0.5": {
+      "precision": 0.9503,
+      "recall": 0.9718,
+      "f1": 0.9609,
+      "tp": 172,
+      "fp": 9,
+      "fn": 5,
+      "n": 2213
+    },
+    "contract_top3": {
+      "top1": {
+        "precision": 0.9779,
+        "recall": 1.0,
+        "f1": 0.9888,
+        "tp": 133,
+        "fp": 3,
+        "fn": 0,
+        "n": 225,
+        "threshold": 0.1,
+        "localization": {
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "n": 133
+        }
+      },
+      "top3": {
+        "precision": 0.9779,
+        "recall": 1.0,
+        "f1": 0.9888,
+        "tp": 133,
+        "fp": 3,
+        "fn": 0,
+        "n": 225,
+        "threshold": 0.1,
+        "localization": {
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "n": 133
+        }
+      },
+      "top5": {
+        "precision": 0.9925,
+        "recall": 0.9925,
+        "f1": 0.9925,
+        "tp": 132,
+        "fp": 1,
+        "fn": 1,
+        "n": 225,
+        "threshold": 0.38,
+        "localization": {
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "n": 133
+        }
+      }
+    },
+    "relaxed_best": {
+      "precision": 0.1704,
+      "recall": 0.904,
+      "f1": 0.2867,
+      "tp": 160,
+      "fp": 779,
+      "fn": 17,
+      "n": 5715,
+      "threshold": 0.94
+    },
+    "relaxed_at_strict_thr": {
+      "precision": 0.1198,
+      "recall": 0.9718,
+      "f1": 0.2133,
+      "tp": 172,
+      "fp": 1264,
+      "fn": 5,
+      "n": 5715
+    }
+  }
+}

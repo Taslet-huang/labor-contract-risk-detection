@@ -9,7 +9,7 @@
 | 层级 | 职责 | 关键产物 | 状态 |
 |---|---|---|---|
 | L1 | 条款级二分类风险初筛（`0`=正常，`1`=风险） | **NFEC 主线** `L1_zh/outputs/nfec_base_lora/`；历史 49 类 `L1_zh/outputs/roberta_zh_lora/`；英文基线 `roberta_cuad_final/` | NFEC 已完成 |
-| L2 | RAG 稠密向量检索，召回相关法条 | `law_faiss.index`（806 条，覆盖 14 部法规/规范）、`law_chunks.txt`；构建脚本 `L2_law/build_index.py`；引用解析 `L2_law/law_ref.py` | 已完成（含新业态两份规范） |
+| L2 | RAG 稠密向量检索，召回相关法条 | `law_faiss.index`（1,385 条，覆盖 16 部法规/规范）、`law_chunks.txt`；构建脚本 `L2_law/build_index.py`；引用解析 `L2_law/law_ref.py` | 已完成（含民法典合同编与两份新业态规范） |
 | L3 | 结论生成：条款分 → 合同三档 → 8 类要素 → 法条引用 | **NFEC 主线** `L3_local/pipeline.py`、`L3_local/eval_local.py`（纯本地）；历史 LLM 版 `L3_llm/` | NFEC 已完成 |
 | L4 | 规则校验，输出可审计风险报告 | **NFEC 主线** `L4_verify/verify_nfec.py`、`L4_verify/run_nfec.py`；历史 `L4_verify/verify.py` | NFEC 已完成（硬拦截证据/引用造假） |
 
@@ -26,6 +26,18 @@
 
 ```powershell
 python chinese_dataset_setup/src/s7_import_nfec.py      # 重建 data/nfec/*（含统计打印）
+```
+
+### 银标补标（`chinese_dataset_setup/src/s8_label_silver.py`）
+
+用 DeepSeek 对风险合同中 `label=-1` 的条款补标（二分类 + 8 类要素），输出 `data/nfec/silver_train.jsonl`（该数据与 A/B/C 对照产物已按「未采用」结论清理，需要时用本脚本重跑生成）。只允许 train，按文本去重（15,579 条 → 3,302 条唯一文本）、断点续跑、失败批次自动重试。全量实测：**15,579/15,579 全覆盖**，风险 2,085 条（13.4%）；要素按条款计（多标签，合计 2,194）：报酬单方控制 940、从属性控制 827、去劳动化 112、单方免责 86、解除权 81、管辖 81、安全转嫁 57、信息授权 10；单合同风险占比中位数 12.5%、最高 30%，无全正或全负合同。
+
+prompt 有两条关键口径：① 单方调价即使附加"提前通知/保障已结算权益"仍判风险；② 不可抗力免责、对等违约赔偿、违法/税务合理追偿、平台选择供应商等排除项判 0。**银标「0」不能当负例**（模型偏保守，有漏标），只建议把 `label=1` 作为额外正例，评测仍只用 dev/test 金标且严格/放宽双口径。
+
+```powershell
+python chinese_dataset_setup/src/s8_label_silver.py --dry-run
+python chinese_dataset_setup/src/s8_label_silver.py --sample 40 --workers 2 --out data/nfec/silver_smoke.jsonl
+python chinese_dataset_setup/src/s8_label_silver.py --workers 8
 ```
 
 ### L1 指标与 RAG A/B（`L1_zh/train_nfec.py`）
@@ -65,9 +77,12 @@ test（225 份，`L3_local/outputs/eval_local_base.json`）：
 
 dev 同口径：三档 macro-F1 0.816、binary F1 0.996、定位 hit@1 0.609，与 test 一致，未见过拟合。要素检测是规则法，瓶颈在关键词覆盖（诚实口径：能识别「从属性/报酬/去劳动化」，对「信息授权、争议管辖」误报偏多）。
 
+**要素语义证据（2026-12-12）**：新增可选语义通道，条款向量与 8 类要素原型的余弦相似度，`--sem-lambda` 控制权重、`--sem-source` 选原型来源。**用 `law_refs` 做法条原型无效**——法条文本互相重叠，8 类排序能力 gold recall@3 仅 0.110（关键词 0.258、criteria 0.522），λ=1 时要素 micro-F1 0.460→0.368、三档 macro-F1 0.816→0.647，已证伪并保留为消融。有效配置是 `--sem-source criteria --sem-lambda 0.1`，且三档的「主导要素数」仍只按关键词分统计（语义只扩要素集合，不改变风险分级）：test 要素 micro-F1 **0.457→0.492**（+3.5 点）、macro 0.393→0.394，三档 0.902/0.827、binary、定位与引用数（1,206，在域 1.000）全部不变；dev 同向（0.460→0.478，三档 0.816 不变）。默认关闭，λ=0 即旧口径。
+
 ```powershell
 python L3_local/pipeline.py --contract-id Contract_00168          # 单合同报告
 python L3_local/eval_local.py --split test --tag base --save-reports
+python L3_local/eval_local.py --split test --tag crit01 --sem-lambda 0.1 --sem-source criteria --save-reports
 ```
 
 ### L4 规则审计（`L4_verify/verify_nfec.py`）
@@ -82,14 +97,15 @@ python L4_verify/run_nfec.py --contract-id Contract_00168 --tag demo    # L1→L
 python L4_verify/run_nfec.py --split test --limit 5 --tag demo_test
 ```
 
-### L2 语料（2026-12-02 重建）
+### L2 语料（2026-12-12 扩充至 1,385 条）
 
+- 2026-12-12 新增三份来源：`民法典`合同编全文（第463~988条，526 条，补齐格式条款 496/497 与免责无效 506）、`劳动争议司法解释二`（法释〔2025〕12 号，21 条，2025-09-01 施行）、`新就业形态人员职业伤害保障办法`（2025-07-01 施行，33 条）。对应 `nfec_taxonomy.yaml` 的 R2 加民法典 496、R4 加 506、R5 加 497/506。原始页面已缓存到 `L2_law/raw/{minfadian,sifa2,zhiyao}.html`。
 - 新增两份新业态规范：`关于维护新就业形态劳动者劳动保障权益的指导意见`（人社部发〔2021〕56 号，19 项）、`关于确立劳动关系有关事项的通知`（劳社部发〔2005〕12 号，5 条 + 分项）。这两份不用「第X条」，`build_index.py` 增加 `style: policy` 解析（按「一、…（一）…」切块、多副本取最长、去页脚噪声）。
-- 语料从 770 条增至 **806 条**；`nfec_taxonomy.yaml` 的每个 `law_refs` 均校验入库（缺失 0 项）。人社部官网对脚本反爬，2005 年通知已缓存到 `L2_law/raw/queren.html`。
+- 语料从 770 → 806 → **1,385 条**；`nfec_taxonomy.yaml` 的每个 `law_refs` 均校验入库（缺失 0 项）。人社部官网对脚本反爬，2005 年通知已缓存到 `L2_law/raw/queren.html`。
 - 引用匹配统一走 `L2_law/law_ref.py`：`parse_chunk` / `parse_ref` / `to_ref` / `ref_matches_chunk`，支持中文条号与政策分项。
 
 ```powershell
-python L2_law/build_index.py            # 重建 806 条索引
+python L2_law/build_index.py            # 重建 1,385 条索引（无 GPU 时自动用 CPU）
 python L2_law/build_index.py --check    # 校验 8 类 law_refs 覆盖
 ```
 
@@ -345,12 +361,38 @@ python L4_verify/verify.py --input L3_llm/outputs/l3_pred_deepseek_td_clean_type
 
 **结论**：pair 级排序能力提升没有转化为端到端增益——模型按 LLM 的严格标签学会了拒绝"法条不足以单独认定违法"的真实金标引用，拦截的 18 条中 15 条金标其实是风险。legal 模式目前应视为高精确率审计层；追求 F1 时用 `--nli-mode none`（规则层 F1 0.9474）。**易踩坑**：`PairDataset` 训练时只喂 `input_ids` / `attention_mask`，推理必须同样丢掉 `token_type_ids`，否则 segment embedding 会让支持概率整体塌到 0.01 左右（已在 `LegalNLIChecker` 修正）。权重约 400MB，已被 `.gitignore` 的 `L4_verify/models/` 覆盖。
 
+## Web 应用（app/，2026-12-13）
+
+把 NFEC 主线包装成单页 H5：粘贴文本或上传 PDF/照片 → 识别 → 风险报告。纯本地、不调用外部 API、不持久化合同原文。
+
+| 文件 | 说明 |
+|---|---|
+| `app/server.py` | FastAPI：`/` 页面、`/api/analyze`、`/api/extract`、`/api/sample`、`/api/health`；启动后后台预热模型 |
+| `app/analyzer.py` | 单例分析器：`L1Scorer` + `LawBook` + `predict_contract`（`sem_lambda=0.1, sem_source=criteria`）+ 内联 L4 `verify_report` |
+| `app/extract_text.py` | PDF 文本层直取（pymupdf），扫描件/照片走本地 OCR（rapidocr-onnxruntime，最多 20 页、单文件 15MB） |
+| `app/textprep.py` | 文本规范化：`第X条` → `N.`，无编号按段落/长句编号，避免 L3 切出零条款导致假阴性 |
+| `app/static/index.html` | 移动端优先单页：三个输入入口、识别结果可编辑、报告渲染（等级/要素/条款/法条/审计） |
+| `app/requirements.txt` | Web 层依赖与版本（核心模型依赖仍见「环境依赖」） |
+
+```powershell
+uv pip install --python .venv\Scripts\python.exe -r app\requirements.txt
+.venv\Scripts\python.exe app\server.py --port 8000    # 默认绑定 0.0.0.0，终端打印局域网地址与二维码
+```
+
+- **手机使用**：默认 `--host 0.0.0.0`，启动时终端打印 `http://<局域网IP>:8000` 和 ASCII 二维码；页面顶部「手机扫码使用」按钮调 `/api/qr` 返回同地址的 SVG 二维码。手机需与电脑同一 WiFi，并允许 Python 通过 Windows 防火墙（专用网络）。仅本机使用可传 `--host 127.0.0.1`。**未对公网开放**，跨网络访问需另行部署或内网穿透。
+
+- 接口只回传「等级/要素/条款/法条/审计」，不泄露本地路径；合同文本仅在内存处理，不落盘。
+- **引用展示降噪（仅 app 层，不改 L3 指标）**：`analyzer.refine_clause_laws` 对有要素归属的条款只保留该要素 `law_refs` 内的引用，每条款最多 2 条；无要素归属的条款保留前 2 条并由前端标注「未归入 8 类要素，仅供参考」。实测余弦相似度分布 0.44–0.75，单纯设阈值无法区分「贴切」与「串池」，故用要素池过滤而非相似度阈值。
+- 实测：30 条条款的合同 CPU 约 4.7s（模型预热另需约 10s，`/api/health` 的 `ready` 字段可查）。
+- 已知限制与离线评测一致：高风险召回 0.45，要素对「信息授权/争议管辖」误报偏多；页面底部已写明免责与适用边界，对外不得宣称"精准判定"。
+- 上线需自行补 HTTPS、限流与鉴权；微信小程序需备案与主体资质，本版用 H5 规避。
+
 ## 环境依赖
 
 已实测：Python 3.13、torch 2.6.0+cu124、transformers 4.57.6、peft 0.19.1、scikit-learn 1.7.1、sentence-transformers、faiss、jieba（BM25 分词）、modelscope（仅用于下载权重）。
 
 - 旧英文适配器 `roberta_cuad_final/` 由 PEFT 0.21.2 保存；当前环境为 0.19.1，加载若报版本错误再升级。
-- 当前仍无 `requirements.txt`，新增依赖时请创建并锁定版本。
+- 根目录仍无 `requirements.txt`；Web 层依赖已固化在 `app/requirements.txt`，核心模型依赖按上方清单安装。
 - 显卡为 RTX 4060 Laptop 8GB：可训练/推理 102M 的 RoBERTa，**无法本地运行 7B 以上 LLM**；L3 走 API。
 
 ## 模型资产与离线加载
@@ -374,7 +416,7 @@ python L4_verify/verify.py --input L3_llm/outputs/l3_pred_deepseek_td_clean_type
 4. **L1 推理参数**：英文 `max_length=256`，中文 `max_length=192`；`torch.no_grad()` 取 argmax，阈值 0.5，标签 `0` 正常 / `1` 风险。
 5. **训练协议**：必须按 `doc_id` 做留一/分组切分；CV 折用最后一轮权重，禁止用留出合同选 epoch；dev/test 不得参与训练、选参或阈值搜索。
 6. **类别不平衡**：train 风险占比 13.1%，训练使用 `CrossEntropyLoss(weight=[1, pos_weight])`，`pos_weight = neg/pos`（约 6.6）；降低权重可提升精确率但降低召回。
-7. **L2 向量模型固定为 `BAAI/bge-small-zh-v1.5`**，向量须 `.astype('float32')`；换 embedder 必须重建索引。当前 `law_faiss.index` 含 **806** 个向量、`law_chunks.txt` 共 806 行（2026-12-02 加入两份新业态规范后重建），行号即 id，不得重排；检索需防御 `idx == -1` 与越界。语料由 `L2_law/sources.yaml` 定义（12 部法规 + 2 份政策文件），修改后跑 `python L2_law/build_index.py` 重建；脚本末尾会自动校验 `nfec_taxonomy.yaml` 的每个 `law_refs` 是否入库（政策文件用 `style: policy`，按「一、…（一）…」切块）。**切分只能在行首识别条号**，不能先把全文压平再用 `第X条` 匹配——条文内部的交叉引用（如"依照本法第四十条"）会把正文切断；多副本页面按条取最长正文，并剔除章节标题、主席令附文和页面导航噪声。旧的 `reuse_existing` 已移除，劳动合同法改为正常抓取/缓存解析，旧 772 条索引备份在 `L2_law/raw/backup_kb772/`（gitignore）。微调检索器产物另存 `L2_law/models/bge-small-zh-legal-ft/` 与 `L2_law/index_ft/`，不改生产索引。**faiss 的 C++ 文件接口打不开含中文的绝对路径**，须用 `faiss.deserialize_index(np.frombuffer(path.read_bytes(), dtype="uint8"))` 读取（见 `L3_local/pipeline.py`）。**引用解析统一走 `L2_law/law_ref.py`**，不要在各层重复实现条号正则。
+7. **L2 向量模型固定为 `BAAI/bge-small-zh-v1.5`**，向量须 `.astype('float32')`；换 embedder 必须重建索引。当前 `law_faiss.index` 含 **1,385** 个向量、`law_chunks.txt` 共 1,385 行（2026-12-12 加入民法典合同编、劳动争议司法解释二、职业伤害保障办法后重建），行号即 id，不得重排；检索需防御 `idx == -1` 与越界。语料由 `L2_law/sources.yaml` 定义（14 部法规 + 2 份政策文件），修改后跑 `python L2_law/build_index.py` 重建；脚本末尾会自动校验 `nfec_taxonomy.yaml` 的每个 `law_refs` 是否入库（政策文件用 `style: policy`，按「一、…（一）…」切块）。**切分只能在行首识别条号**，不能先把全文压平再用 `第X条` 匹配——条文内部的交叉引用（如"依照本法第四十条"）会把正文切断；多副本页面按条取最长正文，并剔除章节标题、主席令附文和页面导航噪声。旧的 `reuse_existing` 已移除，劳动合同法改为正常抓取/缓存解析，旧 772 条索引备份在 `L2_law/raw/backup_kb772/`（gitignore）。微调检索器产物另存 `L2_law/models/bge-small-zh-legal-ft/` 与 `L2_law/index_ft/`，不改生产索引。**faiss 的 C++ 文件接口打不开含中文的绝对路径**，须用 `faiss.deserialize_index(np.frombuffer(path.read_bytes(), dtype="uint8"))` 读取（见 `L3_local/pipeline.py`）。**引用解析统一走 `L2_law/law_ref.py`**，不要在各层重复实现条号正则。
 8. **NFEC 主线不依赖任何外部 API**：数据在 `data/external/` 与 `data/nfec/`，L1 权重在 `L1_zh/outputs/nfec_base_lora/`，L3 在 `L3_local/`，L4 在 `L4_verify/verify_nfec.py` 与 `run_nfec.py`。改动 8 类关键词或 `decision` 规则后，必须重跑 `L3_local/eval_local.py` 的 dev 与 test，不能只改不测；条款级指标必须同时给严格/放宽两种负例口径。
 9. **L3 支持三个 provider**（历史 49 类 LLM 路径）：`deepseek`（官方 API，`deepseek-flash`）、`mimo`（`api.xiaomimimo.com/v1`）、`qwen`（阿里云百炼兼容模式），用 `--provider` 或环境变量 `L3_PROVIDER` 切换。DeepSeek 是推理模型，`max_tokens` 必须 ≥1200，否则思考内容挤占输出、JSON 被截断；qwen 需 `enable_thinking=false`。
 10. **密钥管理**：API Key 只属于 L3，写入 `L3_llm/.env`（已被根 `.gitignore` 的 `.env` 规则覆盖），代码只读环境变量 `DEEPSEEK_*` / `MIMO_*` / `QWEN_*`；禁止硬编码，也不要在 L1 目录下存放凭据。L1 的训练与推理完全本地，不依赖任何 API。

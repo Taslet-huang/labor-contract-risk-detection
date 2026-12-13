@@ -359,7 +359,8 @@ def build_index(chunks: list[tuple[str, str]]) -> None:
     from sentence_transformers import SentenceTransformer
 
     lines = [line for _, line in chunks]
-    model = SentenceTransformer(str(BGE_DIR), device="cuda")
+    device = "cuda" if __import__("torch").cuda.is_available() else "cpu"
+    model = SentenceTransformer(str(BGE_DIR), device=device)
     vecs = model.encode(lines, batch_size=64, normalize_embeddings=True, show_progress_bar=False)
     vecs = np.asarray(vecs, dtype="float32")
     index = faiss.IndexFlatIP(vecs.shape[1])

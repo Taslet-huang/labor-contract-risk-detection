@@ -1,0 +1,7 @@
+# Web 应用层（app/）依赖；模型与检索依赖见 AGENTS.md「环境依赖」
+fastapi==0.168.0
+uvicorn==0.56.0
+python-multipart==0.0.34
+pymupdf==2.2
+rapidocr-onnxruntime==1.4.4
+qrcode==8.2

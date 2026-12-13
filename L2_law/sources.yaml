@@ -45,9 +45,18 @@ laws:
     keep: []
   minfadian:
     name: "民法典"
-    url: ""
-    # 全文站点分页且抓取不稳定，仅保留与劳动合同风险直接相关的条，见 manual/minfadian.txt
-    manual: "minfadian.txt"
+    url: "https://www.spp.gov.cn/spp/ssmfdyflvdtpgz/202008/t20200831_478413.shtml"
+    # 最高检发布的合同编全文（第463~988条），覆盖格式条款、免责条款等直接相关条文
+    keep: []
+  sifa2:
+    name: "劳动争议司法解释二"
+    url: "http://gongbao.court.gov.cn/Details/bb72019c45453f84d920bd6375573e.html"
+    # 法释〔2025〕12 号，2025-09-01 施行：转包/挂靠用工主体责任、二倍工资、无固定期限合同等
+    keep: []
+  zhiyao:
+    name: "新就业形态人员职业伤害保障办法"
+    url: "https://www.scey.gov.cn/public/6598791/11846542.html"
+    # 2025-07-01 施行的试点办法：职业伤害确认、待遇与平台缴费义务，对应 R4 安全责任转嫁
     keep: []
   gerenxinxi:
     name: "个人信息保护法"

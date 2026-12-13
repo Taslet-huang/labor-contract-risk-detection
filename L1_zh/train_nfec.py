@@ -223,6 +223,12 @@ def main() -> None:
     parser.add_argument("--rag", action="store_true", help="把 Top-k 检索法条拼进输入")
     parser.add_argument("--law-k", type=int, default=3)
     parser.add_argument("--smoke", action="store_true", help="只用少量样本验证流程")
+    parser.add_argument("--include-silver", action="store_true",
+                        help="把 data/nfec/silver_train.jsonl 中 label=1 的银标加进 train（只加正例）")
+    parser.add_argument("--neg-limit", type=int, default=0,
+                        help="训练负例随机下采样上限（0=全部），用于 CPU 上的快速同协议对照")
+    parser.add_argument("--silver-neg-limit", type=int, default=0,
+                        help="银标负例采样上限（0=只用银标正例）；需配合 --include-silver")
     parser.add_argument("--tag", default="")
     args = parser.parse_args()
     tag = args.tag or ("nfec_rag" if args.rag else "nfec_base")
@@ -232,10 +238,36 @@ def main() -> None:
     torch.manual_seed(args.seed)
 
     data = {split: load_clauses(split) for split in ("train", "dev", "test")}
+    if args.neg_limit > 0:
+        neg_idx = [i for i, x in enumerate(data["train"]) if x["label"] == 0]
+        keep = set(random.Random(args.seed).sample(neg_idx, min(len(neg_idx), args.neg_limit)))
+        data["train"] = [x for i, x in enumerate(data["train"]) if x["label"] == 1 or i in keep]
+        print(f"负例下采样到 {len(keep)} 条（seed={args.seed}）", flush=True)
+    silver_added = 0
+    silver_neg_added = 0
+    if args.include_silver:
+        silver_path = DATA_DIR / "silver_train.jsonl"
+        if not silver_path.exists():
+            raise SystemExit(f"缺少 {silver_path}，请先运行 chinese_dataset_setup/src/s8_label_silver.py")
+        seen = {x["clause_id"] for x in data["train"]}
+        silver_rows = [r for r in (json.loads(line) for line in silver_path.read_text(encoding="utf-8").splitlines()
+                                   if line.strip())
+                       if r["clause_id"] not in seen]
+        # 银标正例直接加入；银标负例只有显式给 --silver-neg-limit 才采样加入（对照实验用）
+        silver_pos = [r for r in silver_rows if r["label"] == 1]
+        data["train"].extend(silver_pos)
+        silver_added = len(silver_pos)
+        if args.silver_neg_limit > 0:
+            silver_neg = [r for r in silver_rows if r["label"] == 0]
+            picked = random.Random(args.seed).sample(silver_neg, min(len(silver_neg), args.silver_neg_limit))
+            data["train"].extend(picked)
+            silver_neg_added = len(picked)
     if args.smoke:
         for k in data:
             data[k] = data[k][:600]
     print({k: len(v) for k, v in data.items()}, flush=True)
+    if silver_added:
+        print(f"加入银标正例 {silver_added} 条、银标负例 {silver_neg_added} 条（dev/test 未动）", flush=True)
     pos = sum(x["label"] for x in data["train"])
     neg = len(data["train"]) - pos
     pos_weight = neg / max(pos, 1)
@@ -268,7 +300,9 @@ def main() -> None:
         warmup_ratio=0.1,
         fp16=torch.cuda.is_available(),
         logging_steps=50,
-        save_strategy="no",
+        save_strategy="steps",
+        save_steps=25,
+        save_total_limit=2,
         report_to=[],
         dataloader_num_workers=0,
         seed=args.seed,
@@ -278,11 +312,19 @@ def main() -> None:
         train_dataset=ClauseDataset(data["train"], tok, args.rag),
         data_collator=lambda batch: {k: torch.stack([b[k] for b in batch]) for k in batch[0]},
     )
-    trainer.train()
+    ckpt_dir = OUT_DIR / f"{tag}_ckpt"
+    resume = None
+    if ckpt_dir.exists():
+        ckpts = sorted(ckpt_dir.glob("checkpoint-*"), key=lambda p: int(p.name.split("-")[-1]))
+        if ckpts:
+            resume = str(ckpts[-1])
+            print(f"从断点恢复：{resume}", flush=True)
+    trainer.train(resume_from_checkpoint=resume)
 
     probs = {split: predict(model, tok, data[split], args.rag) for split in ("dev", "test")}
     report: dict = {"config": "rag" if args.rag else "baseline", "law_k": args.law_k,
                     "max_len": MAX_LEN, "epochs": args.epochs, "train_size": len(data["train"]),
+                    "silver_positives": silver_added,
                     "pos_weight": round(pos_weight, 2)}
 
     # 条款级：dev 选阈值，test 只报一次

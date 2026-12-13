@@ -16,6 +16,7 @@ venv/
 
 # 原子写入的临时文件
 *.tmp
+.tmp/
 
 # CUAD 原始压缩包（内容与 cuad_data/data/ 重复，可由官方源重新下载）
 cuad_data/data.zip

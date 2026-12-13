@@ -1,0 +1,137 @@
+{
+  "split": "dev",
+  "n_contracts": 225,
+  "config": {
+    "weights": "L1_zh/outputs/nfec_base_lora",
+    "top_k": 3,
+    "law_k": 5,
+    "type_rel": 0.35,
+    "rag": true,
+    "self_rag": false,
+    "sem_lambda": 1.0,
+    "sem_source": "criteria",
+    "gate_score_min": null,
+    "gate_kw_min": null,
+    "sim_min": null,
+    "max_rounds": null
+  },
+  "level3": {
+    "accuracy": 0.7289,
+    "macro_f1": 0.6851,
+    "per_class": {
+      "无风险": {
+        "precision": 1.0,
+        "recall": 0.9891,
+        "f1": 0.9945,
+        "support": 92
+      },
+      "中风险": {
+        "precision": 0.875,
+        "recall": 0.4804,
+        "f1": 0.6203,
+        "support": 102
+      },
+      "高风险": {
+        "precision": 0.3077,
+        "recall": 0.7742,
+        "f1": 0.4404,
+        "support": 31
+      }
+    },
+    "confusion": [
+      [
+        91,
+        0,
+        1
+      ],
+      [
+        0,
+        49,
+        53
+      ],
+      [
+        0,
+        7,
+        24
+      ]
+    ]
+  },
+  "binary": {
+    "precision": 0.9925,
+    "recall": 1.0,
+    "f1": 0.9963,
+    "n": 225
+  },
+  "types": {
+    "micro": {
+      "precision": 0.2321,
+      "recall": 0.9705,
+      "f1": 0.3746
+    },
+    "macro_f1": 0.3257,
+    "exact_match": 0.4044,
+    "per_type": {
+      "从属性控制": {
+        "precision": 0.7388,
+        "recall": 1.0,
+        "f1": 0.8498,
+        "support": 99
+      },
+      "报酬单方控制": {
+        "precision": 0.2632,
+        "recall": 1.0,
+        "f1": 0.4167,
+        "support": 35
+      },
+      "主体关系去劳动化": {
+        "precision": 0.209,
+        "recall": 1.0,
+        "f1": 0.3457,
+        "support": 28
+      },
+      "安全责任转嫁": {
+        "precision": 0.2258,
+        "recall": 1.0,
+        "f1": 0.3684,
+        "support": 28
+      },
+      "单方免责": {
+        "precision": 0.1071,
+        "recall": 0.6667,
+        "f1": 0.1846,
+        "support": 18
+      },
+      "信息强制授权": {
+        "precision": 0.0948,
+        "recall": 1.0,
+        "f1": 0.1732,
+        "support": 11
+      },
+      "解除权失衡": {
+        "precision": 0.125,
+        "recall": 0.9333,
+        "f1": 0.2205,
+        "support": 15
+      },
+      "争议管辖规避": {
+        "precision": 0.0238,
+        "recall": 1.0,
+        "f1": 0.0465,
+        "support": 3
+      }
+    }
+  },
+  "localization": {
+    "hit@1": 0.609,
+    "hit@3": 0.8947,
+    "n": 133
+  },
+  "citations": {
+    "n": 1206,
+    "in_scope": 1.0
+  },
+  "self_rag": {
+    "enabled": false,
+    "avg_citations": 5.36
+  }
+}
